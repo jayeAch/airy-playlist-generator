@@ -104,1313 +104,1140 @@
     <display-name>FaithNFreedomTV</display-name>
     <icon src="" />
   </channel>
-  <programme start="20261211103000 +0000" stop="20261211113000 +0000" channel="airy-607">
-    <title>The Dirt Bike Kid </title>
-    <desc>When his mother sends Jack off with money to buy groceries he happens to lay his hands on a dirt bike which has supercharged magic powers</desc>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-607">
+    <title>The One Eyed Soldiers</title>
+    <desc>A doctors unexpected death in a central European republic sets a series of chilling events into motion</desc>
   </programme>
-  <programme start="20261211113000 +0000" stop="20261211133000 +0000" channel="airy-607">
-    <title>The Boy Who Could Fly</title>
-    <desc>Kindly adolescent Milly Lucy Deakins moves in next door to autistic teen Eric Gibb Jay Underwood The mute Eric whose parents were killed when he was 5 years old lives with his hard-drinking uncle Hugo Fred Gwynne and is obsessed with birds His tendency to stand on rooftops and window ledges posed as if hes flying alarms his social workers but when Eric saves Milly from a potentially deadly fall she begins to believe that the boy really can take flight</desc>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-607">
+    <title>Colorado</title>
+    <desc>Trouble in Colorado is tying up Union troops needed back east during the Civil War and Lieut Burke is sent to investigate Macklin and his gang are causing the problems and Capt Mason joins them When Burke catches up with them he also finds Mason his brother</desc>
   </programme>
-  <programme start="20261211133000 +0000" stop="20261211150000 +0000" channel="airy-607">
-    <title>Surf Ninjas</title>
-    <desc>Brothers Johnny and Adam surfers from California discover that they are in fact heirs to a tiny South Pacific island nation They also discover their hidden talents while fending off a warlord</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="airy-607">
-    <title>TBH 105</title>
-    <desc>TBH 105</desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-607">
-    <title>Petticoat Junction S05E21</title>
-    <desc>Petticoat Junction S05E21</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="airy-607">
+  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="airy-607">
     <title>Filler</title>
     <desc>Filler</desc>
   </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="airy-607">
+  <programme start="20261212080000 +0000" stop="20261212100000 +0000" channel="airy-607">
     <title>Filler</title>
     <desc>Filler</desc>
   </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="airy-607">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-607">
-    <title>Daktari 319</title>
-    <desc>Daktari 319</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211113000 +0000" channel="airy-631">
-    <title>Public Cowboy Number 1</title>
-    <desc>Rustlers using modern technology airplanes shortwave radios refrigerated trucks are Genes target</desc>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211133000 +0000" channel="airy-631">
-    <title>This Man Cant Die</title>
-    <desc>An adventurer vows revenge after he returns home to find his parents murdered and his sister traumatised by the killer</desc>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211143000 +0000" channel="airy-631">
-    <title>Helltown</title>
-    <desc>Can Dare Rudd prove he is responsible enough to win the heart of Judy and also outwit the crooked saloon owner</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="airy-631">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="airy-631">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="airy-631">
-    <title>Petticoat Junction S04E30</title>
-    <desc>Petticoat Junction S04E30</desc>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="airy-631">
-    <title>Petticoat Junction S05E08</title>
-    <desc>Petticoat Junction S05E08</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="airy-631">
-    <title>TBH 207</title>
-    <desc>TBH 207</desc>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="airy-631">
-    <title>TBH 102</title>
-    <desc>TBH 102</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-631">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-605">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-605">
-    <title>Freddys Nightmares </title>
-    <desc>In this follow-up to Photo Finish a phony psychic channeler becomes possessed by Freddy Krueger Meanwhile Freddy makes a surprise appearance at his class reunion to get even with the prom date who scorned him</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-605">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="airy-605">
-    <title>The HItchhiker </title>
-    <desc>A female artists nightmares cause her to lose herself in self-pity mixed with egotism</desc>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="airy-605">
-    <title>The HItchhiker </title>
-    <desc>An indebted conman meats his match</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="airy-605">
-    <title>Werewolf</title>
-    <desc>Eric working in a Mom-and-Pop diner has to save the day when a gang of bikers show up to terrorize Mom Pop and a pretty customer Soups on werewolf style</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="airy-605">
-    <title>Werewolf</title>
-    <desc>Eric tracks the werewolf Janos Skorzeny to Hollywood where Skorzeny has been killing prostitutes But Eric is mistaken for the killer</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="airy-605">
-    <title>Knight 305</title>
-    <desc>Knight 305</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-605">
-    <title>Friday the 13th The Series</title>
-    <desc>Ryan is turned into a servant of the devil and the only hope he has is a young girl who believes in Gods love</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211183000 +0000" channel="airy-605">
-    <title>Cheerleader Camp</title>
-    <desc>A cheerleader Betsy Russell her boyfriend Leif Garrett colleagues and a team mascot Lucinda Dickey attend a competition spoiled by murder</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-632">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-632">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="airy-632">
-    <title>Real McCoys </title>
-    <desc>Grandpa pretends to be able to read so he can vote against an uppity female politician</desc>
-  </programme>
-  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="airy-632">
-    <title>Real McCoys </title>
-    <desc>Grandpa gets struck with jealousy because of Flora MacMichael and tries to take it out on her apple tree</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="airy-632">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="airy-632">
-    <title>BJ and the Bear </title>
-    <desc>BJ helps a pregnant lady who has some very incriminating evidence against the evil sheriff Nathan McCandles on Christmas Eve</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="airy-632">
-    <title>Mister Ed </title>
-    <desc>Roger brings home an inventor-friends homemade lie detector and he hooks it up to Wilbur who later hooks it up to Ed</desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-632">
-    <title>Mister Ed </title>
-    <desc>After Clint Eastwood moves into the neighborhood Mister Ed sets up a party line with his house which causes nothing but problems for Mr Eastwood</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="airy-632">
-    <title>Hogans Heroes</title>
-    <desc>Learning that the German army is manufacturing an improved Tiger tank Hogan and his men are determined to steal one so they can disassemble it and make blueprints for the Allies</desc>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="airy-632">
-    <title>Hogans Heroes</title>
-    <desc>Hogan concocts a Kommandant of the Year award to distract Klink so a new Nazi rocket being stored protectively at Stalag 13 can be sabotaged</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="airy-632">
-    <title>Mchale 416</title>
-    <desc>Mchale 416</desc>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="airy-632">
-    <title>Mchale 329</title>
-    <desc>Mchale 329</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-632">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-612">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="airy-612">
-    <title>The Herculoids</title>
-    <desc>The Herculoids</desc>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="airy-612">
-    <title>The Herculoids </title>
-    <desc>Bubblecrafts rise out of the waters Bubblemen are directed by Brotak to kidnap Zandor and TaraAndropon sends his robots to attack the Herculoids only to be defeated Zandor accepts his challenge as he sends his best warrior Ogron</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-612">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211143000 +0000" channel="airy-612">
-    <title>The Crooked Web</title>
-    <desc>A restaurant owner becomes trapped in a plot to return him to Germany for a murder committed in the war</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="airy-612">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="airy-612">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-612">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="airy-612">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-612">
-    <title>Evening Shade</title>
-    <desc>Evan proposed to Fontana and not everyone is pleased</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-649">
-    <title>Psycho II</title>
-    <desc>As a child Kevin was kidnapped by Freddy Krueger before Freddy was killed by a mob of angry parents</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-649">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-649">
-    <title>Hercules 108</title>
-    <desc>Hercules 108</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="airy-649">
-    <title>Earth Final Conflict</title>
-    <desc>Daan looses his contact with the the Taelon Commonality This causes him to change and Zoor instructs that Daan must be killed; because hes now considered a threat</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="airy-649">
-    <title>War of the Worlds</title>
-    <desc>War of the Worlds</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="airy-649">
-    <title>Swamp Thing</title>
-    <desc>A young loner who believes he is a vampire is accused of murdering his mothers boyfriend</desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-649">
-    <title>Swamp Thing</title>
-    <desc>After seemingly having no interest for so many episodes what happened to Jim Tressa is suddenly in Peru and sidetracked by a voice from her past on a radio</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-649">
-    <title>Space 1999</title>
-    <desc>The Alphans encounter Delmer Plebus Powells Gwent a huge spacecraft which defies aerodynamics and is an extension of Gwents genius and ego</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211183000 +0000" channel="airy-649">
-    <title>Satans Triangle</title>
-    <desc>A mysterious woman is the sole survivor of a boat wreck caused by a sudden terrible storm off the coast of Florida</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211111959 +0000" channel="airy-651">
-    <title>Cheyenne</title>
-    <desc>Cheyenne is driving a herd of horses across land he thought was open range The owner Martin Storm roughs him up and steals them He gets help from a local rancher who has been trying to rid the valley of this menace since he got there</desc>
-  </programme>
-  <programme start="20261211111959 +0000" stop="20261211121544 +0000" channel="airy-651">
-    <title>Young Riders</title>
-    <desc>Young Riders</desc>
-  </programme>
-  <programme start="20261211121544 +0000" stop="20261211133000 +0000" channel="airy-651">
-    <title>Lonesome Dove Outlaw Years</title>
-    <desc>Lonesome Dove Outlaw Years</desc>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="airy-651">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="airy-651">
-    <title>Mission Impossible</title>
-    <desc>A top mob leader Frank Wayne is endangering the US economy Phelpss plan attacks Wayne on various fronts First the IMF watches as Jimmy Bibo one of Waynes associates is forced to dig his own grave The IMF has a doctor ready to revive Bibo -- if Waynes killer leaves the scene in time Second Phelps has a cover as an ambitious prosecutor on Waynes trail Finally Rollin is ready to take Waynes place But once Rollin has made the switch other mob bosses want Wayne to leave the country -- which will ruin the complicated plan</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="airy-651">
-    <title>Dragnet </title>
-    <desc>Dragnet </desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-651">
-    <title>Dragnet </title>
-    <desc>Dragnet </desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-651">
-    <title>The Fugitive S01E24</title>
-    <desc>The Fugitive S01E24</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="airy-651">
-    <title>Big Valley</title>
-    <desc>While in Mexico tending to a Barkley mine Heath aids a Mexican General an old family friend who escapes the wrath of an oppressive leader When it is found out that the General is living in California at the Barkley Ranch Heath is jailed - and his life is used to bargain for the Generals return</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-651">
-    <title>Cheyenne</title>
-    <desc>Cheyenne comes upon a man who has just been shot Arrested by a few riders and on the way to Laramie a hidden benefactor frees him Their new friendship is shaken when he finds the real reason he saved him and who he really is</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211120000 +0000" channel="airy-549">
-    <title>SITTING BULL (1954) </title>
-    <desc>SITTING BULL (1954) | FULL WESTERN MOVIE</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-549">
-    <title>That Elusive Fish Everyone Wants to Catch </title>
-    <desc>That Elusive Fish Everyone Wants to Catch | Recipe Bonus APALACHICOLA Florida Forgotten Coast Van Life Road Trip This Florida State Park Beats Any Crowded Beach</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211134500 +0000" channel="airy-549">
-    <title>Business Network TV</title>
-    <desc>Business Network Television Leslie Brashear Beach Bux Gary White with John Maxwell Method of Public Speaking FGNW Interview with Triumph Gulf Coast</desc>
-  </programme>
-  <programme start="20261211134500 +0000" stop="20261211143000 +0000" channel="airy-549">
-    <title>Outdoors</title>
-    <desc>Rainy Day Family Fun BeachBilly Lifestyle Feeding Chickens With Lex Crazy Snapper &amp; Grouper Fishing  in Apalachicola, FL Apalachicola Porchfest Music Extravagan</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211153000 +0000" channel="airy-549">
-    <title>What to See and Do</title>
-    <desc>Plate to Plate with  Personal Chef  Kali Davis Based in Destin Florida Kissimmee Basin Nature Project Get Ahead at Your Farmers Market 4 Easy Tips Beer Burgers </desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-549">
-    <title>The 3 Julias</title>
-    <desc>3 Julias 30a  Beer 3 Day Part 4 Pt 2 Shrimp on Rosemary Skewers The 3 Julias #juliachild Array 3 Julias 30a Beer Day Part 5 3 Julias 30a  Beer 3 Day Part 4</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211173000 +0000" channel="airy-549">
-    <title>Production Company - Dogwalker </title>
-    <desc>Production Company - Dogwalker | Ben Lemmen
-Grip - Alex Bolen
-Actor - Jack Ferin
-Girl Band - Mieke Moll &amp; Molly Growney
-Locations - Lynn   Renee Kermeen, Mi</desc>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="airy-549">
-    <title>Dining</title>
-    <desc>BeachBilly Lifestyle How Cubs Crawfish Cleans and Cooks Their Crawfish BeachBilly Lifestyle How Cubs Crawfish Cleans and Cooks Their Crawfish BeachBilly Lifesty</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-549">
-    <title>What to See and Do</title>
-    <desc>Beachbilly Lifestyle  ALLIGATOR GAR fishing rodeo   Madisonville Baytowne Golf Course Sandestin  The Raven  Go Play ! Short Trips from 30ACape St George Light o</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211120000 +0000" channel="airy-536">
-    <title>Hockey Night in Thailand 005 Air Reel  Nov172019 Game 1</title>
-    <desc>Hockey Night in Thailand 005 Air Reel  Nov172019 Game 1</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-536">
-    <title>Hockey Night in Thailand 019 Air Reel JAN 19 202 Game 1</title>
-    <desc>Hockey Night in Thailand 019 Air Reel JAN 19 202 Game 1</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="airy-536">
-    <title>Hockey Night in Thailand 003 Air Reel Nov142019 Game 1</title>
-    <desc>Hockey Night in Thailand 003 Air Reel Nov142019 Game 1</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211153000 +0000" channel="airy-536">
-    <title>Hockey Night in Thailand </title>
-    <desc>Hockey Night in Thailand </desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-536">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="airy-536">
-    <title>Lets Go Thailand Sights and Sounds Ep 002</title>
-    <desc>Lets Go Thailand Sights and Sounds Ep 002</desc>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="airy-536">
-    <title>Lets Go Thailand Sights and Sounds Ep 018</title>
-    <desc>Lets Go Thailand Sights and Sounds Ep 018</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="airy-536">
-    <title>Lets Go Thailand SMOKE A Crisis in Northern Thailand The Health Effects and a Solution Ep 027</title>
-    <desc>Lets Go Thailand SMOKE A Crisis in Northern Thailand The Health Effects and a Solution Ep 027</desc>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="airy-536">
-    <title>Lets Go Thailand Urban Farming Wats and Sights Ep 014</title>
-    <desc>Lets Go Thailand Urban Farming Wats and Sights Ep 014</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-536">
-    <title>Lets Go Thailand Sights and Sounds Thailand Ep 029</title>
-    <desc>Lets Go Thailand Sights and Sounds Thailand Ep 029</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211104321 +0000" channel="airy-606">
-    <title>Dawn of the Dead</title>
-    <desc>During an escalating zombie epidemic two Philadelphia SWAT team members a traffic reporter and his TV executive girlfriend seek refuge in a secluded shopping mall</desc>
-  </programme>
-  <programme start="20261211104321 +0000" stop="20261211122852 +0000" channel="airy-606">
-    <title>Night of the Demons</title>
-    <desc>Night of the Demons is a 1988 American supernatural horror film directed by Kevin S Tenney written and produced by Joe Augustyn and starring Amelia Kinkade Cathy Podewell Linnea Quigley Hal Havins and Alvin Alexis</desc>
-  </programme>
-  <programme start="20261211122852 +0000" stop="20261211141705 +0000" channel="airy-606">
-    <title>Jaws of Satan</title>
-    <desc>A preacher whose ancestors were cursed by Druids battles Satan who has taken the form of a huge snake</desc>
-  </programme>
-  <programme start="20261211141705 +0000" stop="20261211163701 +0000" channel="airy-606">
-    <title>Freddys Return A Nightmare Reborn</title>
-    <desc>As a child Kevin was kidnapped by Freddy Krueger before Freddy was killed by a mob of angry parents Although he was rescued by the detective that arrested Krueger he was left scarred emotionally and psychologically 13 years have passed and Kevins family has moved back to Elm Street stirring up Kevins darkest memories A weakened desperate Freddy trapped in the dream world by his mother a nun named Sister Mary Helena following the events of Nightmare 5 has caught Kevins scent the one that got away</desc>
-  </programme>
-  <programme start="20261211163701 +0000" stop="20261211180658 +0000" channel="airy-606">
-    <title>The Return</title>
-    <desc>In New Mexico an alien spacecraft abducts two young children and an old man 25 years later the children are returned as adults to the same town now beset by strange cattle mutilations</desc>
-  </programme>
-  <programme start="20261211180658 +0000" stop="20261211183000 +0000" channel="airy-606">
-    <title>Children of the Corn </title>
-    <desc>Two lovers stumble across a small American town where local children have killed the adult population in a bizarre ritual</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-629">
-    <title>315 the Moment of Truth</title>
-    <desc>The Cobras a vicious street gang rule an embattled high school with their violent brand of terror But theyre headed for a showdown when an ex-gang-member-gone-good challenges their brutal reign</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211130000 +0000" channel="airy-629">
-    <title>The Incredible Hulk Returns</title>
-    <desc>Hopefully on the verge of curing his Hulk condition Banner meets his colleague Don Blake who is mystically linked to a Viking warrior Thor</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211163000 +0000" channel="airy-629">
-    <title>El Cid 1961 Charlton Heston  Sophia Loren</title>
-    <desc>El Cid 1961 Charlton Heston  Sophia Loren</desc>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="airy-629">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211183000 +0000" channel="airy-629">
-    <title>El Cid 1961 Charlton Heston  Sophia Loren</title>
-    <desc>El Cid 1961 Charlton Heston  Sophia Loren</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-625">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-625">
-    <title>Freddys Nightmares </title>
-    <desc>In this follow-up to Photo Finish a phony psychic channeler becomes possessed by Freddy Krueger Meanwhile Freddy makes a surprise appearance at his class reunion to get even with the prom date who scorned him</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-625">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="airy-625">
-    <title>The HItchhiker </title>
-    <desc>A female artists nightmares cause her to lose herself in self-pity mixed with egotism</desc>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="airy-625">
-    <title>The HItchhiker </title>
-    <desc>An indebted conman meats his match</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="airy-625">
-    <title>Werewolf</title>
-    <desc>Eric working in a Mom-and-Pop diner has to save the day when a gang of bikers show up to terrorize Mom Pop and a pretty customer Soups on werewolf style</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="airy-625">
-    <title>Werewolf</title>
-    <desc>Eric tracks the werewolf Janos Skorzeny to Hollywood where Skorzeny has been killing prostitutes But Eric is mistaken for the killer</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="airy-625">
-    <title>Knight 305</title>
-    <desc>Knight 305</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-625">
-    <title>Friday the 13th The Series</title>
-    <desc>Ryan is turned into a servant of the devil and the only hope he has is a young girl who believes in Gods love</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211183000 +0000" channel="airy-625">
-    <title>Cheerleader Camp</title>
-    <desc>A cheerleader Betsy Russell her boyfriend Leif Garrett colleagues and a team mascot Lucinda Dickey attend a competition spoiled by murder</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-650">
-    <title>The Horror at 37000 Feet</title>
-    <desc>An invisible demon in the cargo hold of a jet airliner terrorizes the passengers</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211130000 +0000" channel="airy-650">
-    <title>Cheerleader Camp</title>
-    <desc>A cheerleader Betsy Russell her boyfriend Leif Garrett colleagues and a team mascot Lucinda Dickey attend a competition spoiled by murder</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211150000 +0000" channel="airy-650">
-    <title>Wes Cravens Night Visions</title>
-    <desc>A cop teams up with a psychic to track down a serial killer</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211170000 +0000" channel="airy-650">
-    <title>Demons</title>
-    <desc>A group of random people are invited to a screening of a mysterious movie only to find themselves trapped in the theater with ravenous demons</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211183000 +0000" channel="airy-650">
-    <title>The Slumber Party Massacre</title>
-    <desc>With her parents out of town high school senior Trish decides to throw a slumber party but things go downhill when an escaped killer wielding a power drill is loose in the neighbourhood</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-405">
-    <title>Darcizzle Offshore</title>
-    <desc>DRONE BLACKTIP SHARK HUNT! Florida Offshore Fishing Video Massive SAILFISH Surprise! Epic MULTI-SPECIES Fishing Video Inshore Saltwater Fishing with Devon, 14, </desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-405">
-    <title>Darcizzle Offshore</title>
-    <desc>Giant Mutton Snapper! (Catch Clean Cook) COCONUT Crusted Snapper, MUST TRY! TRASH FISH Catch &amp; Cook!  Cocktail BLUEFISH with Surprising Results Florida Lobster:</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-405">
-    <title>Darcizzle Offshore</title>
-    <desc>Massive Crabs in our Pots! New 2022 Catch &amp; Cook UH OH! Category 5 HURRICANE IRMA is heading right for us! Ultimate TRASH Fish Taste Test! Jack Crevalle Catch a</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="airy-405">
-    <title>Darcizzle Offshore</title>
-    <desc>Giant Bullfrog Hunting with Gigging Spear! Catch &amp; Cook Deep Sea TROLLING for Mahi Mahi! (Bad Knife INJURY Caught on Camera!) Barracudas and Bloody Sharks</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="airy-405">
-    <title>Darcizzle Offshore</title>
-    <desc>GIANT CRAPPIE Fishing with 15  Fishing Rods! HOW TO Catch Crappie Lake Okeechobee, FL Live Bait &amp; How To Tips Inshore Fishing the Barra Bounty Online This Catch</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="airy-405">
-    <title>Darcizzle Offshore</title>
-    <desc>The MOST SNOOK I've Caught THIS YEAR! ft. Off Grid with Doug &amp; Stacy! Fans Trying to Fatten Him Up? Fishing the Florida Keys, Marathon; Day One...blown tires &amp; </desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-405">
-    <title>Catch, Clean and Cook!</title>
-    <desc>UNEXPECTED Catch, Never Caught One This Big! Catch and Cook CRABBING on Long Island! New York BLUE CRABS Catch, Clean &amp; Cook! Florida Mahi Mahi Sandbar Cookout!</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="airy-405">
-    <title>Darcizzle Offshore</title>
-    <desc>MEGA Winners &amp; Big Boxes LIVE HOW TO fishing for beginners: Gambler Little EZ soft plastic</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-405">
-    <title>Darcizzle Offshore</title>
-    <desc>First Cooking HOW TO: Redneck Fish Fry Searching for MONKEYS in Florida!? Found on an ISLAND in a RIVER! Fishing for GIANT Peacock Bass in Florida feat. HOW TO </desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211103030 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Colton Cronkite v. Todd Vatcher</desc>
-  </programme>
-  <programme start="20261211103030 +0000" stop="20261211104651 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Callum Jones v. Rikki Fortuna</desc>
-  </programme>
-  <programme start="20261211104651 +0000" stop="20261211105802 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Georgina van der Linden v. Samantha Van Doorn</desc>
-  </programme>
-  <programme start="20261211105802 +0000" stop="20261211110357 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Kelsey Andries v. Jamie Droeske</desc>
-  </programme>
-  <programme start="20261211110357 +0000" stop="20261211111459 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Live from Hollywood, CA on January 24, 2019, Karate Combat: Hollywood kicks off Karate Combat's sophomore season. Held at the Avalon, the former Hollywood Palace building, near the famous intersection of Hollywood and Vine. Ilies Mardhi v. Daniel Viveros.</desc>
-  </programme>
-  <programme start="20261211111459 +0000" stop="20261211112553 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Zack Clout-Bonner v. Herlvio Cruz</desc>
-  </programme>
-  <programme start="20261211112553 +0000" stop="20261211113306 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>James Saville v. Martin Sheridan</desc>
-  </programme>
-  <programme start="20261211113306 +0000" stop="20261211114521 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Martin Pacas v. Ismael Lazaar</desc>
-  </programme>
-  <programme start="20261211114521 +0000" stop="20261211115216 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Minh Pham v. Zack Darling</desc>
-  </programme>
-  <programme start="20261211115216 +0000" stop="20261211120319 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Live from Hollywood, CA on January 24, 2019, Karate Combat: Hollywood kicks off Karate Combat's sophomore season. Held at the Avalon, the former Hollywood Palace building, near the famous intersection of Hollywood and Vine. Elhadji Ndour v. Calum Robb.</desc>
-  </programme>
-  <programme start="20261211120319 +0000" stop="20261211121431 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Jack Andrews v. Kingsley Crawford</desc>
-  </programme>
-  <programme start="20261211121431 +0000" stop="20261211121631 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211121631 +0000" stop="20261211121703 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211121703 +0000" stop="20261211124314 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>You've seen the fight - now hear what Sean Quinn has to say about his main event bout against Noah Ali at HK49!</desc>
-  </programme>
-  <programme start="20261211124314 +0000" stop="20261211124706 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Anis Dada v. Scott Turner</desc>
-  </programme>
-  <programme start="20261211124706 +0000" stop="20261211131316 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Sam Franchi moved from Venezuela to Canada when he was 14 years old. His initial introduction to martial arts came first through Jiu Jitsu. He eventually made a complete transition to MMA. He is the Hard Knocks Flyweight Champion in the amateur division and hopes to keep a clean record while working his way professional division.</desc>
-  </programme>
-  <programme start="20261211131316 +0000" stop="20261211132119 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Pouria Rashidi v. Dominic Dillon</desc>
-  </programme>
-  <programme start="20261211132119 +0000" stop="20261211132216 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211132216 +0000" stop="20261211133439 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Lucia Krajcovic v. Sammy Lee Brown</desc>
-  </programme>
-  <programme start="20261211133439 +0000" stop="20261211133639 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211133639 +0000" stop="20261211133742 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211133742 +0000" stop="20261211133814 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211133814 +0000" stop="20261211133842 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211133842 +0000" stop="20261211143441 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211143441 +0000" stop="20261211145051 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Stephan Puetz v. Rashid Yusupov</desc>
-  </programme>
-  <programme start="20261211145051 +0000" stop="20261211150027 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Nick Agallar v. Nardu Debrah</desc>
-  </programme>
-  <programme start="20261211150027 +0000" stop="20261211151030 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Pouria Rashidi v. Dominic Dillon</desc>
-  </programme>
-  <programme start="20261211151030 +0000" stop="20261211151738 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Professional and Amateur fighters from across North America battle it out in Hard Knocks' cage. Devon Smith v. Derek Daku.</desc>
-  </programme>
-  <programme start="20261211151738 +0000" stop="20261211151801 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Chris Kaminesky v. Damien DiMarco - HKF</desc>
-  </programme>
-  <programme start="20261211151801 +0000" stop="20261211151828 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Antonin Marconi v. Rachid Magmadi</desc>
-  </programme>
-  <programme start="20261211151828 +0000" stop="20261211161358 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
-  </programme>
-  <programme start="20261211161358 +0000" stop="20261211161434 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Chris Smith v. Gareth Millar</desc>
-  </programme>
-  <programme start="20261211161434 +0000" stop="20261211163239 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Nathan Smandych v. Luis David Cruz Hernandez</desc>
-  </programme>
-  <programme start="20261211163239 +0000" stop="20261211163929 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Professional and Amateur fighters from across North America battle it out in Hard Knocks' cage. Tyrone Halkett v. Travis Favel.</desc>
-  </programme>
-  <programme start="20261211163929 +0000" stop="20261211164932 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Pouria Rashidi v. Dominic Dillon</desc>
-  </programme>
-  <programme start="20261211164932 +0000" stop="20261211165552 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Jake Peacock v. Chris Rockwell</desc>
-  </programme>
-  <programme start="20261211165552 +0000" stop="20261211170712 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Professional and Amateur fighters from across North America battle it out in Hard Knocks' cage. Elvis Vukaj v. Randy Mahon.</desc>
-  </programme>
-  <programme start="20261211170712 +0000" stop="20261211171727 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Pascu Ion v. Hakon Foss</desc>
-  </programme>
-  <programme start="20261211171727 +0000" stop="20261211183000 +0000" channel="airy-443">
-    <title>Hard Knocks</title>
-    <desc>Luis Tavares v. Fatih Ulusoy Endy Semeleer v. Redouan Laarkoubi Jonay Risco v. Buakaw Banchamek Martin Pacas v. Hicham Achalhi Ilias Ennahachi v. Krobsut Fairtex Levi Rigters v. Bruno Susano Imad Assli v. Tomoyuki</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211120000 +0000" channel="airy-505">
-    <title>The Dre Infinite Capri Compton Interview</title>
-    <desc>From different worlds and 2 different culturals Meet the rap star and the opera star who got together an made a few hits</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-505">
-    <title>The Jaxx Kellerman Interview</title>
-    <desc>Meet this young lady who writes and performs with a real chip on her shoulder Jaxx Kellerman on the Sherard Show</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211143000 +0000" channel="airy-505">
-    <title>The Harold Vann II Interview</title>
-    <desc>Hear the riveting story of a preacher whose promiscuous life almost destroyed him</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211160000 +0000" channel="airy-505">
-    <title>The Malik Spellman Interview</title>
-    <desc>Meet the man in 1992 who helped to end the Rodney King riots</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211173000 +0000" channel="airy-505">
-    <title>The K Victoria Exclusive Interview</title>
-    <desc>Sherard sits down with Carribbean superstar K Victoria Hear how shes changing the world with her music</desc>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="airy-505">
-    <title>The Tim Hayes Interview</title>
-    <desc>Sherard sits down with the man who has turn comedy into an art</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-505">
-    <title>The Chef Felicia Grady Cooking Special</title>
-    <desc>World renown chef Ms Felicia Grady stops by the show to cook a delicious meal for the crew</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211112031 +0000" channel="airy-585">
-    <title>Country Music</title>
-    <desc>Country Music Video Mix</desc>
-  </programme>
-  <programme start="20261211112031 +0000" stop="20261211121956 +0000" channel="airy-585">
-    <title>Country Music</title>
-    <desc>Country Music Video Mix</desc>
-  </programme>
-  <programme start="20261211121956 +0000" stop="20261211131947 +0000" channel="airy-585">
-    <title>Country Music</title>
-    <desc>Country Music Video Mix</desc>
-  </programme>
-  <programme start="20261211131947 +0000" stop="20261211141917 +0000" channel="airy-585">
-    <title>Country Music</title>
-    <desc>Country Music Video Mix</desc>
-  </programme>
-  <programme start="20261211141917 +0000" stop="20261211153000 +0000" channel="airy-585">
-    <title>Country Music</title>
-    <desc>Country Music Video Mix</desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211163928 +0000" channel="airy-585">
-    <title>24 Hour Country Music Videos</title>
-    <desc>Country Music Video Mix</desc>
-  </programme>
-  <programme start="20261211163928 +0000" stop="20261211180000 +0000" channel="airy-585">
-    <title>Country Music</title>
-    <desc>All Country Music</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-585">
-    <title>Country Music</title>
-    <desc>Country Music</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211113000 +0000" channel="airy-556">
-    <title>my jam music videos of the week</title>
-    <desc>my jam music videos of the week</desc>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="airy-556">
-    <title>Official Video Heartbreak in Reverse by Houston Bernard feat Ashley Jordan</title>
-    <desc>Official Video Heartbreak in Reverse by Houston Bernard feat Ashley Jordan</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-556">
-    <title>my jam music videos of the week</title>
-    <desc>my jam music videos of the week</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="airy-556">
-    <title>Flight To London No Ones Forgiven Official Video</title>
-    <desc>Flight To London No Ones Forgiven Official Video</desc>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211133334 +0000" channel="airy-556">
-    <title>BeckMartin DJ Asym Its About Friday Night Official Music Video</title>
-    <desc>BeckMartin DJ Asym Its About Friday Night Official Music Video</desc>
-  </programme>
-  <programme start="20261211133334 +0000" stop="20261211140000 +0000" channel="airy-556">
-    <title>Golden Boy Fospassin Salsa festivals</title>
-    <desc>Golden Boy Fospassin Salsa festivals</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="airy-556">
-    <title>Ron Brunk Wander In Wander Out Official Music Video blender3d indiemusic wanderlust wanderer</title>
-    <desc>Ron Brunk Wander In Wander Out Official Music Video blender3d indiemusic wanderlust wanderer</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211143309 +0000" channel="airy-556">
-    <title>YEAR OF THE SQRAT ATTACK</title>
-    <desc>YEAR OF THE SQRAT ATTACK</desc>
-  </programme>
-  <programme start="20261211143309 +0000" stop="20261211143827 +0000" channel="airy-556">
-    <title>Soul Circus Cowboys feat Eddy Raven I Got Mexico</title>
-    <desc>Soul Circus Cowboys feat Eddy Raven I Got Mexico</desc>
-  </programme>
-  <programme start="20261211143827 +0000" stop="20261211144202 +0000" channel="airy-556">
-    <title>Laura Sawosko Take My Hand Official Video</title>
-    <desc>Laura Sawosko Take My Hand Official Video</desc>
-  </programme>
-  <programme start="20261211144202 +0000" stop="20261211144601 +0000" channel="airy-556">
-    <title>Wyoming Wind Lee Sims countrymusic truecountrymusic newmusicfriday</title>
-    <desc>Wyoming Wind Lee Sims countrymusic truecountrymusic newmusicfriday</desc>
-  </programme>
-  <programme start="20261211144601 +0000" stop="20261211145209 +0000" channel="airy-556">
-    <title>Stacy Burk Together We Ride Official Music Video</title>
-    <desc>Stacy Burk Together We Ride Official Music Video</desc>
-  </programme>
-  <programme start="20261211145209 +0000" stop="20261211145547 +0000" channel="airy-556">
-    <title>Matt Allum As The Tires Burn Official Music Video</title>
-    <desc>Matt Allum As The Tires Burn Official Music Video</desc>
-  </programme>
-  <programme start="20261211145547 +0000" stop="20261211150252 +0000" channel="airy-556">
-    <title>Orphan Train Official Video Trey Hensley Rob Ickes Tammy Rogers</title>
-    <desc>Orphan Train Official Video Trey Hensley Rob Ickes Tammy Rogers</desc>
-  </programme>
-  <programme start="20261211150252 +0000" stop="20261211153000 +0000" channel="airy-556">
-    <title>Power Take Off Dixie Cup Official Video</title>
-    <desc>Power Take Off Dixie Cup Official Video</desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211153525 +0000" channel="airy-556">
-    <title>Divergent — “Rev It Up” Official Music Video</title>
-    <desc>Divergent — “Rev It Up” Official Music Video</desc>
-  </programme>
-  <programme start="20261211153525 +0000" stop="20261211154207 +0000" channel="airy-556">
-    <title>HighWay HI WAY Official Music Video</title>
-    <desc>HighWay HI WAY Official Music Video</desc>
-  </programme>
-  <programme start="20261211154207 +0000" stop="20261211160000 +0000" channel="airy-556">
-    <title>Abused</title>
-    <desc>Abused</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="airy-556">
-    <title>CANNING Solitude Official Video</title>
-    <desc>CANNING Solitude Official Video</desc>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211163313 +0000" channel="airy-556">
-    <title>Bucky Heard My Best Days Official Music Video</title>
-    <desc>Bucky Heard My Best Days Official Music Video</desc>
-  </programme>
-  <programme start="20261211163313 +0000" stop="20261211163846 +0000" channel="airy-556">
-    <title>Chris Chitsey Chasing Taillights Official Music Video</title>
-    <desc>Chris Chitsey Chasing Taillights Official Music Video</desc>
-  </programme>
-  <programme start="20261211163846 +0000" stop="20261211164444 +0000" channel="airy-556">
-    <title>The Providers Friends Perfect Day</title>
-    <desc>The Providers Friends Perfect Day</desc>
-  </programme>
-  <programme start="20261211164444 +0000" stop="20261211165135 +0000" channel="airy-556">
-    <title>RobinEnglish GiveEmHellKid OfficialMusicVideo</title>
-    <desc>RobinEnglish GiveEmHellKid OfficialMusicVideo</desc>
-  </programme>
-  <programme start="20261211165135 +0000" stop="20261211165523 +0000" channel="airy-556">
-    <title>Robert Eskridge Southern Daze She Took Everything But The Blame</title>
-    <desc>Robert Eskridge Southern Daze She Took Everything But The Blame</desc>
-  </programme>
-  <programme start="20261211165523 +0000" stop="20261211170000 +0000" channel="airy-556">
-    <title>Will Carter Band Holdin On</title>
-    <desc>Will Carter Band Holdin On</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211170453 +0000" channel="airy-556">
-    <title>The Infamous HER Born Outta Step Official Music Video</title>
-    <desc>The Infamous HER Born Outta Step Official Music Video</desc>
-  </programme>
-  <programme start="20261211170453 +0000" stop="20261211173000 +0000" channel="airy-556">
-    <title>M Spano — Something Different Official Music Video</title>
-    <desc>M Spano — Something Different Official Music Video</desc>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211183000 +0000" channel="airy-556">
-    <title>my jam music videos of the week</title>
-    <desc>my jam music videos of the week</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-550">
-    <title>Celebrity Interviews</title>
-    <desc>: Christina Milian : Taylor Hawkins (Foo Fighters) and Chad Smith (Red Hot Chili Peppers) : Remy Ma (2022) : Chrisette Michele : Gordon Ramsay : NXT's Charlotte</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-550">
-    <title>Sidewalks TV</title>
-    <desc>: Hong Chau and Mark Johnson (Downsizing) : Big Show (Paul Wight) : Lynn Whitfield : Jon Provost : Jonathan and Drew Scott</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-550">
-    <title>Sidewalks TV</title>
-    <desc>: Bill and Giuliana Rancic (2022) : Ayesha Curry : Josh Holloway (2011) : Billy Bob Thornton : Jackie Collins (1998)</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="airy-550">
-    <title>Sidewalks TV</title>
-    <desc>: Terrence J : James Frey (Endgame) : Soman Chainani : Patrick Wilson : Jim Capobianco (2023) : Robert Picardo (Online Bonus)</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="airy-550">
-    <title>Sidewalks TV</title>
-    <desc>: Brian Goodman (Chance) : Ricky Schroder (My Fighting Season) : JC Lee, Part 2 (Extended Web Version) : Rebecca Romijn  Lindy Booth : Criss Angel : Ed Asner (2</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="airy-550">
-    <title>Celebrity Interviews</title>
-    <desc>: Brian Kelly - The Points Guy : Topher Grace : Pat Priest (The Munsters) : The Honky Tonk Man : Katie Armiger (part 3 of three)</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-550">
-    <title>Sidewalks TV</title>
-    <desc>Sidewalks Entertainment: Sizzle Reel (2020) TIFF: The Sisters Brothers Stargate actors (Michael Shanks, Christopher Judge  Ben Browder) Remembering James Doohan</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="airy-550">
-    <title>Celebrity Interviews</title>
-    <desc>: Tori Spelling : Soman Chainani (2023) : Alice Braga (Queen of the South) : Andre Comeau : Shirley MacLaine (Elsa  Fred)</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-550">
-    <title>Sidewalks TV</title>
-    <desc>: David Alan Grier : Cesar Millan (2021) : Claudia Jordan, Kj Dismute and AJ Akua Johnson (VH1 Couples Retreat) : Christian Kane and Gina Bellman (Leverage: Red</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-551">
-    <title>Beachy Beach</title>
-    <desc>Waterfront home on Grand Lagoon  Gulf Front Condo Rosemary Beach Living in Panama City Beach &amp; Beyond! beachshow-xS_N9gt7Nno] Horizon South 21C Condoðï¸Livi</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-551">
-    <title>Beachy Beach</title>
-    <desc>Living in Panama City Beach &amp; Beyond beachshow-dCWakg2dQxw] Laguna Beach across from sandðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Hot 30A Property~Cy</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-551">
-    <title>Beachy Beach</title>
-    <desc>Origins Condoðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Callaway Cornersðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Seychelles Condo ðï¸Liv</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="airy-551">
-    <title>Beachy Beach</title>
-    <desc>Panama City Beach off North Lagoon Palm Grove Living in Panama City Beach  Beyond! West Endðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Colony Clubðï¸</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="airy-551">
-    <title>Beachy Beach</title>
-    <desc>The Coveðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Jennifer Jones Glam Jam 16 Celebrity Interview East End PCB Hot Spotsðï¸Living in Panama City Be</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="airy-551">
-    <title>Beachy Beach</title>
-    <desc>Panama City Beach New Construction lumbus Hot 30A Property~Cypress Breeze Plantation~Living in Panama City Beach and Beyond! Latitude Margaritaville Watersoundð</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-551">
-    <title>Slot 10</title>
-    <desc>Lee Ann Leonard Glam Jam 16 Celebrity Interview West End Condo on Panama City Beachðï¸Living in Panama City Beach &amp; Beyond!ðï¸ West End of Panama City B</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="airy-551">
-    <title>Slot 11</title>
-    <desc>Brad Stephens &amp; Sunjammers Support GLAM JAM 16 - Beachy Beach East End PCB Hot Spotsðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Waterfront Deer Point La</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-551">
-    <title>Beachy Beach</title>
-    <desc>Seychelles Condo ðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Panama City Beach Great Neighborhoodðï¸Preserve Bay living in Panama City Beach   Lagun</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>Deborah Riley Draper Interview - Georgia Hollywood Review TV - Mark Boomershine - Georgia Hollywood Review TV LIFE BINDER - Movie of the Week Short Film Mark St</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>Atlanta Jewish Film Festival 2020 - Georgia Hollywood Review TV Latina Women In Media Atlanta  - GHR Entertainment News Today Georgia Film and Television News |</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>Ryan Dennis Interviewing DC the Brain Supreme v3 Whoomp There it is ! Chris LeDoux - GHR Talks Live During Quarantine Advertise with the Georgia Hollywood Revie</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>Stickz Greenz - Georgia Hollywood Review TV Ryan Millsap Terri J. Vaughn interview - Georgia Hollywood Review TV Deborah Riley Draper Interview - Georgia Hollyw</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>LIFE BINDER - Movie of the Week Short Film Georgia Hollywood Review's Up Close &amp; Personal Red Carpet Interviews October 28, 2021 Denitra Isler Interview - Georg</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>Chris LeDoux, Founder/Senior VFX Supervisor of Crafty Apes - Georgia Hollywood Review TV David Rams - Georgia Hollywood Review TV Mark Stiemke - Georgia Hollywo</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>Mark Boomershine - Georgia Hollywood Review TV Paul Jenkins, META Studios - Georgia Hollywood Review TV Terri J. Vaughn interview - Georgia Hollywood Review TV </desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>Alahna Lark - Georgia Hollywood Review TV Brady Lowe, owner of The Pantry - Georgia Hollywood Review LIFE BINDER - Movie of the Week Short Film Deborah Riley Dr</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-552">
-    <title>GeorgiaHollywood programming</title>
-    <desc>Alexander Premiere - Georgia Hollywood Review TV Denitra Isler Interview - Georgia Hollywood Review TV Cas Sigers Beedles - Georgia Hollywood Review TV Nasim - </desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-633">
-    <title>Filler</title>
-    <desc>Filler</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="airy-633">
-    <title>The Herculoids</title>
-    <desc>The Herculoids</desc>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="airy-633">
-    <title>The Herculoids</title>
-    <desc>The Herculoids</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="airy-633">
-    <title>Jayce and The Wheeled Warriors</title>
-    <desc>Gillian and Flora sense Vantus presence again and Gillian also senses a great deal of power Vantu has captured the magic of the world and put it in a pyramid When he delivers Jayce to Saw Boss the power will be his to use without interference</desc>
-  </programme>
-  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="airy-633">
-    <title>Jayce and The Wheeled Warriors</title>
-    <desc>Gillian and Flora sense Vantus presence again and Gillian also senses a great deal of power Vantu has captured the magic of the world and put it in a pyramid When he delivers Jayce to Saw Boss the power will be his to use without interference</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="airy-633">
-    <title>MASK</title>
-    <desc>VENOM plans to steal currency from the Philadelphia Mint using a gravity ray which can melt anything in their path and also produce impenetrable crystal armor for their vehicles</desc>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="airy-633">
-    <title>MASK</title>
-    <desc>VENOM steals a seemingly worthless painting from a home in Rio De Janeiro Matt Trakker calls in the MASK team after learning the painting may contain a secret map to lost Nazi treasure</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="airy-633">
-    <title>Tenkoman</title>
-    <desc>Reunion in the Wilderness
-</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="airy-633">
+  <programme start="20261212100000 +0000" stop="20261212103000 +0000" channel="airy-607">
     <title>Teknoman</title>
     <desc>Brothers of Light and Shadow
 </desc>
   </programme>
-  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="airy-633">
-    <title>Captain N  The Game Master</title>
-    <desc>When the lost city of Kongoland arises after 1000 years the N-Team goes to investigate When they arrive an ancient treasure possesses Princess Lana with the spirit of Konga the leader of the Konkas</desc>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="airy-607">
+    <title>MASK</title>
+    <desc>VENOM terrorize military aircraft with a submarine that is equipped with an anti gravity force-field and a tractor ray</desc>
   </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-633">
-    <title>Captain N  The Game Master</title>
-    <desc>Count Gruemon steals Kevins Power Pad and Zapper in Hyrule Kevin and Link head out to the world of Puss n Boots to retrieve the stolen items</desc>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="airy-607">
+    <title>Dungeons  Dragons </title>
+    <desc>At the end of their patience with Venger ruining their attempts to return home the kids resolve to bring the fight to him</desc>
   </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="airy-633">
-    <title>Dungeons  Dragons</title>
-    <desc>The pupils seek out and find Merlin and hell teach the pupil Presto magic if he stays with Merlin Presto decides to stay and attempts a spell to create a way home but the spell summons dragons instead which attack a nearby village</desc>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-607">
+    <title>Jayce and The Wheeled Warriors</title>
+    <desc>Saw Boss blackmails King Phineas into luring Jayce with an image of his father to a planet where Saw Boss is ready to destroy him Saw Boss makes good his threat to pull the Vortex Plug which would allow the atmosphere of the upper level</desc>
   </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="airy-633">
-    <title>Dungeons  Dragons</title>
-    <desc>The Realm is being destroyed by a horrible Demo-Dragon The only weapon that can stop it is the Treasure of Tardos but even if they get it the team will need a most unlikely ally</desc>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-631">
+    <title>Sea Hunt </title>
+    <desc>While on a covert mission for the US Government Mike discovers a few unsavory inhabitants on what was supposedly a deserted island</desc>
   </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="airy-633">
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="airy-631">
+    <title>Sea Hunt </title>
+    <desc>While in the dangerous jungles of Ecuador Mike takes desperate measures to save the life of his very ill infant godson</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-631">
+    <title>12 OClock High</title>
+    <desc>Gen Savage outfits some of his planes with bigger guns to try to reduce heavy losses but if a US senator remains unconvinced he could lose his command</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="airy-631">
+    <title>Dark Shadows</title>
+    <desc>Dark Shadows</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="airy-631">
+    <title>Dark 303</title>
+    <desc>Dark 303</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-631">
+    <title>Dark 306</title>
+    <desc>Dark 306</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-631">
+    <title>Dark 308</title>
+    <desc>Dark 308</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212082428 +0000" channel="airy-631">
+    <title>Dark 308</title>
+    <desc>Dark 308</desc>
+  </programme>
+  <programme start="20261212082428 +0000" stop="20261212092406 +0000" channel="airy-631">
+    <title>Sing Cowboy Sing</title>
+    <desc>Joe and Benny are two cowboys are on tour in the Wild West as a singing duo usually without a penny in their pockets to spare Joe is a talented rodeo-rider which fascinates the little girl Susanne and gives her the wish to have him as a father Her mother Maria however is to marry the evil rich farmer Dave Susanne wants to stop the wedding so she sneaks aboard Joe and Bennys wagon to persuade them to intervene Dave brands them as kidnappers forcing them to flee as outlaws to one of the families tyrannized by Dave Together they strike back at Dave at which point Maria sees that hes the wrong man for her</desc>
+  </programme>
+  <programme start="20261212092406 +0000" stop="20261212112357 +0000" channel="airy-631">
+    <title>The Hanging Tree</title>
+    <desc>Joseph a doctor keeps dominating peoples lives He frees a robber Rune from getting hanged; and forces his charge on him too as compensation Things change when Elizabeth enters Josephs life</desc>
+  </programme>
+  <programme start="20261212112357 +0000" stop="20261212120000 +0000" channel="airy-631">
+    <title>Invincible Super Chan</title>
+    <desc>Invincible Super Chan</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-605">
     <title>Filler</title>
     <desc>Filler</desc>
   </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-633">
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-605">
+    <title>The Hitchhiker </title>
+    <desc>Small-time crook Mickey aspires to work as a runner for drug lord Joey Stregga To achieve this aim Mickey sets up his innocent ex-hooker girlfriend Pearl on a date with Stregga but pays heavily for betraying her pure love for him</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="airy-605">
+    <title>Werewolf</title>
+    <desc>Eric seeks safe haven in a monastery but the monks there have secrets of their own In the past the werewolf Skorzeny paid a visit to the monastery and turned at least one of the monks</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="airy-605">
+    <title>Werewolf</title>
+    <desc>In a run down hotel in a town where a slasher has killed 7 people Eric checks in after inquiring about Skorzeny He meets several people staying at the hotel including a man in black who reveals that he is also werewolf born in 1468</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-605">
+    <title>Knight 304</title>
+    <desc>Knight 304</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212085202 +0000" channel="airy-605">
+    <title>Knight 304</title>
+    <desc>Knight 304</desc>
+  </programme>
+  <programme start="20261212085202 +0000" stop="20261212094556 +0000" channel="airy-605">
+    <title>Friday the 13th The Series</title>
+    <desc>A vengeful quadriplegic discovers that she can regain control of her body with the help of a magic wheelchair</desc>
+  </programme>
+  <programme start="20261212094556 +0000" stop="20261212111012 +0000" channel="airy-605">
+    <title>The Strange and Deadly Occurance</title>
+    <desc>Something or someone haunts a couples Robert Stack Vera Miles new home in the country</desc>
+  </programme>
+  <programme start="20261212111012 +0000" stop="20261212120000 +0000" channel="airy-605">
+    <title>Freddys Nightmares </title>
+    <desc>When a lecherous psychiatrist hypnotizes a female patient and seduces her hes caught by a colleague so he resorts to drastic measures to cover up his crime Meanwhile a man who has accidentally murdered is coerced by his girlfriend into undergoing plastic surgery to change his appearance -- but they unknowingly choose the face of a mobster who recently turned states evidence and is being pursued by a hit man</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-632">
+    <title>Real McCoys </title>
+    <desc>Grampa is in desperate need of character witnesses to testify on his behalf at his parking ticket trial</desc>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="airy-632">
+    <title>Real McCoys </title>
+    <desc>The McCoys teach a wealthy couple the joys of simple living</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-632">
     <title>Filler</title>
     <desc>Filler</desc>
   </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-661">
-    <title>The Stratosphere Adventure  Episode 9</title>
-    <desc>The Stratosphere Adventure  Episode 9</desc>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="airy-632">
+    <title>BJ and the Bear</title>
+    <desc>B J McKay a guitar-playing independent trucker who travels with a fun-loving chimpanzee named Bear finds himself caught up with a bunch of young women trying to flee a white slaver who happens to be the local sheriff The Foundlings part 2</desc>
   </programme>
-  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="airy-661">
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-632">
+    <title>Mister Ed </title>
+    <desc>Wilbur and his neighbor Roger are banished to the barn by their wives</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-632">
+    <title>Mister Ed </title>
+    <desc>Mister Ed is stolen and hidden in a sorority house basement Its Wilbur dressed in drag to the rescue</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="airy-632">
+    <title>Hogans 314</title>
+    <desc>Hogans 314</desc>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="airy-632">
+    <title>Hogans Hereos</title>
+    <desc>When a British commando unit is captured before they can blow up a crucial German ammo dump Hogan and his men attempt to finish the job</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="airy-632">
+    <title>Mchale 317</title>
+    <desc>Mchale 317</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="airy-632">
+    <title>Mchale 336</title>
+    <desc>Mchale 336</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="airy-632">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="airy-632">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-612">
+    <title>Ator the Fighting Eagle</title>
+    <desc>The son of Torren learns of his heritage goes to avenge the deaths of his fellow villagers and rescue his sister from the evil Dakkar and his spider cult</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212063000 +0000" channel="airy-612">
+    <title>Bail Out</title>
+    <desc>A sleazy bail bondsman thinks he has finally gotten his big break when a millionaire heiress gets busted with drug dealers If she shows up in court it could mean a million dollars to him If she doesnt he could be ruined When the deal gets too complicated he hires a playboy bounty hunter to keep an eye on his investment But who is going to keep an eye on him</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212093000 +0000" channel="airy-612">
+    <title>Becket</title>
+    <desc>King Henry II of England comes to terms with his affection for his close friend and confidant Thomas Becket who finds his true honor by observing Gods divine will rather than the Kings</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="airy-612">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="airy-612">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="airy-612">
+    <title>The Herculoids </title>
+    <desc>The Herculoids </desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-612">
+    <title>The Herculoids </title>
+    <desc>The Herculoids </desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-649">
+    <title>Hercules 107</title>
+    <desc>Hercules 107</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-649">
+    <title>Earth Final Conflict  </title>
+    <desc>Liam and Augur are in a Taelon shuttle craft when something happens they get thrown into a parallel universe They discover that humanity is at war with the Taelons Theyre taken by the rebels and discover that Sandovals counterpart leads them And Lilis works for the Taelons</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="airy-649">
+    <title>War of the Worlds</title>
+    <desc>The remaining members of the team set up a new home and try to deal with their grief The Morthren also have to find a fresh refuge and as part of this they kidnap and duplicate a priest who runs a homeless shelter</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-649">
+    <title>Swamp Thing</title>
+    <desc>Jim encounters Humphrey a dwarf who has escaped from the evil Dr Arcane</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-649">
+    <title>Swamp Thing</title>
+    <desc>Arcane makes a woman look like Hollands wife He makes sure Holland aka Swamp Thing sees her He approaches her and she runs away He later tests her She then asks him for his notes hoping it could help him But Arcane is after one of his formulas At the same time Holland recalls his last moments with his wife and moment when he became Swamp Thing because of Arcane</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="airy-649">
+    <title>Space 1999</title>
+    <desc>Maintenance technician Ted Clifford is possessed by an eerie yellow glow which ultimately kills him It transpires that it is coming from a planet called Triton which captures the Alphans and insists that Helena should become the Eyes of Triton Before long she is acting just as Ted Clifford did before his death</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="airy-649">
+    <title>Dark Night of the Scarecrow</title>
+    <desc>In a small Southern town four vigilantes wrongfully execute a mentally-challenged man but after the court sets them free mysterious accidents begin to kill them off one by one</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="airy-649">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-651">
+    <title>Lonesome Dove Outlaw Years</title>
+    <desc>Lonesome Dove Outlaw Years</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-651">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="airy-651">
+    <title>Mission Impossible</title>
+    <desc>A cocky sleazy and horny late night talk radio host brings in a sexy female guest who claims the aliens gave her the solution to evil in the world - a monster that eats bad people who agree to it He laughs it off at first</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-651">
+    <title>Dragnet</title>
+    <desc>Friday and Gannon try to track down the driver who hit and run with a pedestrian</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-651">
+    <title>Dragnet </title>
+    <desc>Dragnet </desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="airy-651">
+    <title>The Fugitive S04E03</title>
+    <desc>The Fugitive S04E03</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="airy-651">
+    <title>Big Valley</title>
+    <desc>A neighbors young second wife is more romantically interested in her stepson than her husband Her jealousy of Audra the stepsons childhood sweetheart leads to a shooting-and puts Audra in danger from the husband</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="airy-651">
+    <title>Cheyenne</title>
+    <desc>Cheyenne must fight a Comanche Indian chief in swallowing sand to save a wagon load of people who banded together under various circumstances They are stranded with no hope of rescue or supplies First one who yells out for help loses</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="airy-651">
+    <title>Young Riders</title>
+    <desc>Young Riders</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-549">
+    <title>What to See and Do</title>
+    <desc>SKYDIVE NW Florida Fantastic Tandem Sky dive Santa Rosa Beach Florida 30a 30A Misfits Visit  Dune Allen Beach on #30A Baytowne Golf Course Sandestin  The Raven </desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-549">
+    <title>Music Scene</title>
+    <desc>Kevin Palmer Music, LLC
+TRT:  4:20
+ISRC:  USL4R2312132
+Song IPI#   BMI# 072317354
+Songwriters:   Brian Kevin Palmer
+Songwriters IPI#:   BMI# 1127362280 As</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="airy-549">
+    <title>The Midnight Movie</title>
+    <desc>¸ Summertime (1955)</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212093000 +0000" channel="airy-549">
+    <title>Sherlock Holmes movies </title>
+    <desc>Sherlock Holmes movies | The Case of the Jolly Hangman | Sherlock Holmes tv series 1954 Sherlock Holmes 1080p | The Case of Texas Cowgirl | Sherlock Holmes movi</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="airy-549">
+    <title>What to See and Do</title>
+    <desc>7 Restaurants in Destin FL  True Southern Accent Tour Distillery 98 Santa Rosa Beach Florida Destin Harbor Boardwalk, where the city of Destin started Anna on t</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="airy-549">
+    <title>SITTING BULL (1954) </title>
+    <desc>SITTING BULL (1954) | FULL WESTERN MOVIE</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-536">
+    <title>Undocumented</title>
+    <desc>Undocumented</desc>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212063000 +0000" channel="airy-536">
+    <title>Spirits of Bruce Lee</title>
+    <desc>Spirits of Bruce Lee</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="airy-536">
+    <title>The Tsunami in Thailand 2004</title>
+    <desc>The Tsunami in Thailand 2004</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-536">
+    <title>Lets Go Thailand Sights and Sounds Ep 008</title>
+    <desc>Lets Go Thailand Sights and Sounds Ep 008</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-536">
+    <title>Lets Go Thailand The Thailand Project Ep 013</title>
+    <desc>Lets Go Thailand The Thailand Project Ep 013</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212093000 +0000" channel="airy-536">
+    <title>Hockey Night in Thailand</title>
+    <desc>Hockey Night in Thailand</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212103000 +0000" channel="airy-536">
+    <title>Hockey Night in Thailand  002 Air Reel NOV 7 2019 Game 2</title>
+    <desc>Hockey Night in Thailand  002 Air Reel NOV 7 2019 Game 2</desc>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212113000 +0000" channel="airy-536">
+    <title>Hockey Night in Thailand 020 Air Reel JAN 19 202 Game 2</title>
+    <desc>Hockey Night in Thailand 020 Air Reel JAN 19 202 Game 2</desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-536">
+    <title>Hockey Night in Thailand  008 Air Reel Nov 21 2019 Game 2</title>
+    <desc>Hockey Night in Thailand  008 Air Reel Nov 21 2019 Game 2</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212063000 +0000" channel="airy-606">
+    <title>Guyver II Dark Hero</title>
+    <desc>Sean Barker unwilling host to an alien bio-armor known as the Guyver must fight the Kronos Corporation again before they discover the secrets of the Guyvers origin</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212080000 +0000" channel="airy-606">
+    <title>The Return of Swamp Thing</title>
+    <desc>The evil Arcanes stepdaughter helps the muck-monster defeat the madman before he can unleash his genetic mutations Based on DC Comics characters</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212100000 +0000" channel="airy-606">
+    <title>Battle Beyond The Stars</title>
+    <desc>Shad of Akir Richard Thomas recruits a space cowboy George Peppard and other warriors to defend his planet from a barbarians army </desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="airy-606">
+    <title>Krull</title>
+    <desc>On the planet of Krull an evil creature called the Beast decimates the worlds army and kidnaps the lovely Princess Lyssa Lysette Anthony who is destined to become queen Her brave beau Prince Colwyn Ken Marshall leads a motley band of warriors including Ergo David Battley and Kegan Liam Neeson to rescue his beloved However before he can face the Beast Colwyn must locate a mystical weapon known as the Glaive which he can use to slay the hideous villain </desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-629">
+    <title>Hellbound </title>
+    <desc>Two Chicago cops Chuck Norris Calvin Levels investigate a murder until they encounter an ancient demon</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212070000 +0000" channel="airy-629">
+    <title>Return of the Tiger</title>
+    <desc>Return of the Tiger</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-629">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212080001 +0000" stop="20261212113000 +0000" channel="airy-629">
+    <title>El Cid 1961 Charlton Heston  Sophia Loren</title>
+    <desc>El Cid 1961 Charlton Heston  Sophia Loren</desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-629">
+    <title>El Cid 1961 Charlton Heston  Sophia Loren</title>
+    <desc>El Cid 1961 Charlton Heston  Sophia Loren</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-625">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-625">
+    <title>The Hitchhiker </title>
+    <desc>Small-time crook Mickey aspires to work as a runner for drug lord Joey Stregga To achieve this aim Mickey sets up his innocent ex-hooker girlfriend Pearl on a date with Stregga but pays heavily for betraying her pure love for him</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="airy-625">
+    <title>Werewolf</title>
+    <desc>Eric seeks safe haven in a monastery but the monks there have secrets of their own In the past the werewolf Skorzeny paid a visit to the monastery and turned at least one of the monks</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="airy-625">
+    <title>Werewolf</title>
+    <desc>In a run down hotel in a town where a slasher has killed 7 people Eric checks in after inquiring about Skorzeny He meets several people staying at the hotel including a man in black who reveals that he is also werewolf born in 1468</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-625">
+    <title>Knight 304</title>
+    <desc>Knight 304</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212085202 +0000" channel="airy-625">
+    <title>Knight 304</title>
+    <desc>Knight 304</desc>
+  </programme>
+  <programme start="20261212085202 +0000" stop="20261212094556 +0000" channel="airy-625">
+    <title>Friday the 13th The Series</title>
+    <desc>A vengeful quadriplegic discovers that she can regain control of her body with the help of a magic wheelchair</desc>
+  </programme>
+  <programme start="20261212094556 +0000" stop="20261212111012 +0000" channel="airy-625">
+    <title>The Strange and Deadly Occurance</title>
+    <desc>Something or someone haunts a couples Robert Stack Vera Miles new home in the country</desc>
+  </programme>
+  <programme start="20261212111012 +0000" stop="20261212120000 +0000" channel="airy-625">
+    <title>Freddys Nightmares </title>
+    <desc>When a lecherous psychiatrist hypnotizes a female patient and seduces her hes caught by a colleague so he resorts to drastic measures to cover up his crime Meanwhile a man who has accidentally murdered is coerced by his girlfriend into undergoing plastic surgery to change his appearance -- but they unknowingly choose the face of a mobster who recently turned states evidence and is being pursued by a hit man</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-650">
+    <title>Night of the Zombies</title>
+    <desc>Investigators search for soldiers missing bodies and hear unbelievable rumors about zombies Dismissing those rumors they set out to investigate After two men are found dead CIA special-agent Nick Monroe is sent to flush out what are suspected to be deserters from the old US Army Chemical Corps unit Nicks ruthless investigation uncovers a ghoulish plot of world domination but first he must escape the horror that does not want to be known yet!</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212070000 +0000" channel="airy-650">
+    <title>The Midnight Hour</title>
+    <desc>Teenage Halloween pranksters Shari Belafonte-Harper LeVar Burton Lee Montgomery revive a 300-year-old witch and some of her ghoul friends</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-650">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212093000 +0000" channel="airy-650">
+    <title>The Strange and Deadly Occurance</title>
+    <desc>Something or someone haunts a couples Robert Stack Vera Miles new home in the country</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212110000 +0000" channel="airy-650">
+    <title>The Horror at 37000 Feet</title>
+    <desc>An invisible demon in the cargo hold of a jet airliner terrorizes the passengers</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="airy-650">
+    <title>Dark Night of the Scarecrow</title>
+    <desc>In a small Southern town four vigilantes wrongfully execute a mentally-challenged man but after the court sets them free mysterious accidents begin to kill them off one by one</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-405">
+    <title>Darcizzle Offshore</title>
+    <desc>I Catch &amp; Cook the World's Thinnest Fish! Florida Fishing Couple Gets SMOKED! Fishing Lure HOW TO: Live Target Mullet Popper</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-405">
+    <title>Darcizzle Offshore</title>
+    <desc>Florida Keys Flats Fishing for Sharks Video! Fish FLYING in the Boat! Florida Deep Sea Slow Pitch Jigging Florida Inshore Fishing &amp; Crabbing SUCCESS with my SIS</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="airy-405">
+    <title>Darcizzle Offshore</title>
+    <desc>ALLIGATOR Stalks Bass Fishing Girl! Outboard ENGINE FAIL  Miles Out while Deep Sea Fishing in our FLATS BOAT! How To Fish A Jig 101 - Bass Fishing WE WON! Huge </desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-405">
+    <title>Darcizzle Offshore</title>
+    <desc>Girl Fishing SW Florida catches Redfish, Sheepshead and Black Drum Deep Lake Florida Bass Fishing Video ft. Mikey Balzz Lunch on the Sandbar! Giant Rudderfish C</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="airy-405">
+    <title>Darcizzle Offshore</title>
+    <desc>Surprise Massive Catch! Offshore Fishing for Monsters, Palm Beach, FL 1,200 Times Deadlier Than CYANIDE! Eating the Toxic Rabbit Fish MONSTER Mistake on Deep Fl</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="airy-405">
+    <title>Darcizzle Offshore</title>
+    <desc>Beginner's Guide to BASS FISHING - Part 5 - Baits and Tackle LIGHT TACKLE Sheepshead Fishing! STUART Florida Fishing (Winter in Paradise!) Florida Keys Inshore </desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="airy-405">
+    <title>Darcizzle Offshore</title>
+    <desc>Florida Inshore Fishing for Jack Crevalles ft. BEST LURES Florida BEACH FISHING for Massive Tarpon &amp; Blacktip Sharks HOW TO rig a live bait for Maximum Action; </desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="airy-405">
+    <title>Darcizzle Offshore</title>
+    <desc>Florida Offshore Mahi Saltwater Fishing ft. ANGRY BIRDS Unexpected GIANT CATCH Florida Fishing! FIRST TIME EVER Catching this Fish! Catch &amp; Cook Florida Gulf Sp</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212041130 +0000" channel="airy-443">
+    <title>Out of the Cage - Misha Cirkunov.mp4</title>
+    <desc>Out of the Cage - Misha Cirkunov.mp4</desc>
+  </programme>
+  <programme start="20261212041130 +0000" stop="20261212041619 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Ciaran Harrison v. Adeeb Islam</desc>
+  </programme>
+  <programme start="20261212041619 +0000" stop="20261212044233 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212044233 +0000" stop="20261212044559 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Some of the best finishes from 'Shock N Awe'.</desc>
+  </programme>
+  <programme start="20261212044559 +0000" stop="20261212051225 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Out of the Cage reveals the private thoughts and emotions of an MMA fighter, the ambition that drives them and how they are affected when encountering defeat or facing triumph. Featuring Lindsay Garbatt at HK40</desc>
+  </programme>
+  <programme start="20261212051225 +0000" stop="20261212052350 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Phanomsack Bounpaseth v. Binaebi Otoru</desc>
+  </programme>
+  <programme start="20261212052350 +0000" stop="20261212054005 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Sean McKinnon v. Rhys Jones</desc>
+  </programme>
+  <programme start="20261212054005 +0000" stop="20261212054101 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212054101 +0000" stop="20261212055826 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Xavier Sedras v. Jefferson George</desc>
+  </programme>
+  <programme start="20261212055826 +0000" stop="20261212060026 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212060026 +0000" stop="20261212060122 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212060122 +0000" stop="20261212060251 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212060251 +0000" stop="20261212065326 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212065326 +0000" stop="20261212065931 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Jonay Risco v. Tayfun Ozcan</desc>
+  </programme>
+  <programme start="20261212065931 +0000" stop="20261212071027 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Live from Hollywood, CA on January 24, 2019, Karate Combat: Hollywood kicks off Karate Combat's sophomore season. Held at the Avalon, the former Hollywood Palace building, near the famous intersection of Hollywood and Vine. Nadege Ait-Ibrahim v. Ana Luiza Ferreira.</desc>
+  </programme>
+  <programme start="20261212071027 +0000" stop="20261212071229 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Loic Marty v. Jake Bostwick</desc>
+  </programme>
+  <programme start="20261212071229 +0000" stop="20261212071535 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212071535 +0000" stop="20261212080847 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The School of Hard Knocks 23 filmed at the Subway Soccer Center in Calgary. Professional and Amateur fighters from across North America battle in the cage. Elvis Vukaj vs. Randy Mahon; Keegan Oliver vs. Blake Sigvaldason</desc>
+  </programme>
+  <programme start="20261212080847 +0000" stop="20261212082558 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212082558 +0000" stop="20261212083519 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Live from Hollywood, CA on January 24, 2019, Karate Combat: Hollywood kicks off Karate Combat's sophomore season. Held at the Avalon, the former Hollywood Palace building, near the famous intersection of Hollywood and Vine. Jonas Correia v. Luis Diogo</desc>
+  </programme>
+  <programme start="20261212083519 +0000" stop="20261212084713 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Professional and Amateur fighters from across North America battle it out in Hard Knocks' cage. Greg Steen v. Elvis Vukaj.</desc>
+  </programme>
+  <programme start="20261212084713 +0000" stop="20261212090440 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212090440 +0000" stop="20261212091447 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>A private pre-season event held in a secret warehouse in Budapest, Hungary, the inaugural Karate Combat: Genesis event took place on February 3, 2018. The event showcases the incredible depth of the fight roster highlighting many karate legends in various weight classes, competing for the first time ever in this new sporting league.</desc>
+  </programme>
+  <programme start="20261212091447 +0000" stop="20261212091616 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212091616 +0000" stop="20261212105929 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Vladimír Moravcík v. Nampon Top Phuket Milan Paleš v. Youssef Challouki Vladimir Konsky v. Przemyslav Goss Martin Pacas v. Yurii Gorbenko Marvin Monteiro v. Stefan Meszaros Monika Chochliková v. Catia Batista Daniel Kolanski v. Michal Helbich Tomas Senkyr v. Igor Lyokhin</desc>
+  </programme>
+  <programme start="20261212105929 +0000" stop="20261212112531 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212112531 +0000" stop="20261212113421 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Rodrigo Damm v. Kultar Singh Gill</desc>
+  </programme>
+  <programme start="20261212113421 +0000" stop="20261212113517 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212113517 +0000" stop="20261212113526 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>The Premier MMA promotion, Telecast live across the globe Showcasing some of the worlds best MMA athletes.</desc>
+  </programme>
+  <programme start="20261212113526 +0000" stop="20261212114653 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Adam Hensen v. Derek Jolivette</desc>
+  </programme>
+  <programme start="20261212114653 +0000" stop="20261212120000 +0000" channel="airy-443">
+    <title>Hard Knocks</title>
+    <desc>Brett Caswell v. Josh Bangert</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-505">
+    <title>The Brian Stanley Interview</title>
+    <desc>The master writer and producer Mr Brian Stanley returns to the Sherard Show to talk about his upcoming film and play</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212053000 +0000" channel="airy-505">
+    <title>The ZOCHI Exclusive Interview</title>
+    <desc>My family has osterized me for being queer Meet the African princess whose gender preferences has cost her her family</desc>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212070000 +0000" channel="airy-505">
+    <title>822 FC</title>
+    <desc>822 FC</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-505">
+    <title>The April Taylor Interview</title>
+    <desc>Join me as I sit down with the lady whose upcoming celebrity tell all book will blow your mind Meet the lovely Ms April Taylor</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="airy-505">
+    <title>The DC Glenn Exclusive Interview</title>
+    <desc>Meet the man who created a 90s anthem that set the trend for Hip Hop Music today</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="airy-505">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212103000 +0000" channel="airy-505">
+    <title>The Cynda Williams Interview</title>
+    <desc>Meet the lady who became a star in the 1990s hit movie Mo Betta Blues Hear how selling herself out to become rich was and still isnt an option</desc>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212120000 +0000" channel="airy-505">
+    <title>The Chico Brown Exclusive Interview</title>
+    <desc>From being the Co-defendant to Rick Ross to becoming a successful film maker Chico Brown stops by the show to set the record straight</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-585">
+    <title>Country Music</title>
+    <desc>Country Music Video Mix</desc>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212053000 +0000" channel="airy-585">
+    <title>Country Music</title>
+    <desc>Country Music Video Mix</desc>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212070000 +0000" channel="airy-585">
+    <title>Country Music</title>
+    <desc>Country Music Video Mix</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-585">
+    <title>Country Music</title>
+    <desc>Country Music</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212093000 +0000" channel="airy-585">
+    <title>Country Music</title>
+    <desc>Country Music Video Mix</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212103000 +0000" channel="airy-585">
+    <title>Country Music</title>
+    <desc>Country Music Video Mix</desc>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212120000 +0000" channel="airy-585">
+    <title>Country Music</title>
+    <desc>Country Music Video Mix</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-556">
+    <title>Forever single Official Music Video The Swansons</title>
+    <desc>Forever single Official Music Video The Swansons</desc>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="airy-556">
+    <title>Heartracer Cold Blooded Official Music Video</title>
+    <desc>Heartracer Cold Blooded Official Music Video</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212050418 +0000" channel="airy-556">
+    <title>Youth is Wasted on the Young 4K Web</title>
+    <desc>Youth is Wasted on the Young 4K Web</desc>
+  </programme>
+  <programme start="20261212050418 +0000" stop="20261212050822 +0000" channel="airy-556">
+    <title>Rocks Off</title>
+    <desc>Rocks Off</desc>
+  </programme>
+  <programme start="20261212050822 +0000" stop="20261212051313 +0000" channel="airy-556">
+    <title>Gypsy Girl Live</title>
+    <desc>Gypsy Girl Live</desc>
+  </programme>
+  <programme start="20261212051313 +0000" stop="20261212051849 +0000" channel="airy-556">
+    <title>Keenya Mo Croi 4K Web</title>
+    <desc>Keenya Mo Croi 4K Web</desc>
+  </programme>
+  <programme start="20261212051849 +0000" stop="20261212052314 +0000" channel="airy-556">
+    <title>Wrong Child 4K Web</title>
+    <desc>Wrong Child 4K Web</desc>
+  </programme>
+  <programme start="20261212052314 +0000" stop="20261212052639 +0000" channel="airy-556">
+    <title>Thats All She Wrote Live</title>
+    <desc>Thats All She Wrote Live</desc>
+  </programme>
+  <programme start="20261212052639 +0000" stop="20261212053000 +0000" channel="airy-556">
+    <title>ROCKS OFF V2 4k WEB</title>
+    <desc>ROCKS OFF V2 4k WEB</desc>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212060000 +0000" channel="airy-556">
+    <title>Youth Is Waisted on the Young Live</title>
+    <desc>Youth Is Waisted on the Young Live</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212060317 +0000" channel="airy-556">
+    <title>Aria Mody - Made In India</title>
+    <desc>Aria Mody - Made In India</desc>
+  </programme>
+  <programme start="20261212060317 +0000" stop="20261212063000 +0000" channel="airy-556">
+    <title>Candice_night-the_last_goodnye</title>
+    <desc>Candice_night-the_last_goodnye</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212063418 +0000" channel="airy-556">
+    <title>Dead Man Walking ft Leland Chapman Official Music Video Kevin Palmer</title>
+    <desc>Dead Man Walking ft Leland Chapman Official Music Video Kevin Palmer</desc>
+  </programme>
+  <programme start="20261212063418 +0000" stop="20261212070000 +0000" channel="airy-556">
+    <title>Chris Chitsey Chasing Taillights Official Music Video</title>
+    <desc>Chris Chitsey Chasing Taillights Official Music Video</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-556">
+    <title>Let Him Be A Lesson Official Music Video</title>
+    <desc>Let Him Be A Lesson Official Music Video</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-556">
+    <title>Laura Sawosko Take My Hand Official Video</title>
+    <desc>Laura Sawosko Take My Hand Official Video</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212080330 +0000" channel="airy-556">
+    <title>🎹 DYNAMO – Belton Mouras Jr ft Tony Saunders Gerald Albright Official Music Video</title>
+    <desc>🎹 DYNAMO – Belton Mouras Jr ft Tony Saunders Gerald Albright Official Music Video</desc>
+  </programme>
+  <programme start="20261212080330 +0000" stop="20261212080941 +0000" channel="airy-556">
+    <title>Barefootin Official Music Video Becky Denton</title>
+    <desc>Barefootin Official Music Video Becky Denton</desc>
+  </programme>
+  <programme start="20261212080941 +0000" stop="20261212083000 +0000" channel="airy-556">
+    <title>“Glow” by LUC Official Music Video</title>
+    <desc>“Glow” by LUC Official Music Video</desc>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212093000 +0000" channel="airy-556">
+    <title>my jam music videos of the week</title>
+    <desc>my jam music videos of the week</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212093415 +0000" channel="airy-556">
+    <title>Patrick Wolf The Laughing Dove Official Music Video</title>
+    <desc>Patrick Wolf The Laughing Dove Official Music Video</desc>
+  </programme>
+  <programme start="20261212093415 +0000" stop="20261212100000 +0000" channel="airy-556">
+    <title>California Summer Dream Official Music Video</title>
+    <desc>California Summer Dream Official Music Video</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212100513 +0000" channel="airy-556">
+    <title>JFK Live</title>
+    <desc>JFK Live</desc>
+  </programme>
+  <programme start="20261212100513 +0000" stop="20261212100931 +0000" channel="airy-556">
+    <title>THATS ALL SHE WROTE V2 FINAL WEB</title>
+    <desc>THATS ALL SHE WROTE V2 FINAL WEB</desc>
+  </programme>
+  <programme start="20261212100931 +0000" stop="20261212101520 +0000" channel="airy-556">
+    <title>Space Girls v1</title>
+    <desc>Space Girls v1</desc>
+  </programme>
+  <programme start="20261212101520 +0000" stop="20261212101859 +0000" channel="airy-556">
+    <title>Space Girls 4K Web</title>
+    <desc>Space Girls 4K Web</desc>
+  </programme>
+  <programme start="20261212101859 +0000" stop="20261212102236 +0000" channel="airy-556">
+    <title>Wrong Child Live</title>
+    <desc>Wrong Child Live</desc>
+  </programme>
+  <programme start="20261212102236 +0000" stop="20261212102611 +0000" channel="airy-556">
+    <title>Leaving on a Jet Plane 4K Web</title>
+    <desc>Leaving on a Jet Plane 4K Web</desc>
+  </programme>
+  <programme start="20261212102611 +0000" stop="20261212103000 +0000" channel="airy-556">
+    <title>Nothing Live</title>
+    <desc>Nothing Live</desc>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="airy-556">
+    <title>People Are Mad 4K Web</title>
+    <desc>People Are Mad 4K Web</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="airy-556">
+    <title>Sam Julian What I Feel Inside Official Video</title>
+    <desc>Sam Julian What I Feel Inside Official Video</desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-556">
+    <title>Leon Lewis No Blues In Heaven</title>
+    <desc>Leon Lewis No Blues In Heaven</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-550">
+    <title>Sidewalks TV</title>
+    <desc>: Joe Gatto and Sal Vulcano (The Misery Index) : Jason Silva (Brain Games) : Haley Lu Richardson and Justin Baldoni (Five Feet Apart) : Ariel Martin, Chandler K</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-550">
+    <title>Sidewalks TV</title>
+    <desc>: Debbie Reynolds : Buddy Valastro (Cake Boss) : Anton Yelchin, Felicity Jones, Drake Doremus (Like Crazy) : Marlon Wayans : Rose Matafeo and Nikesh Patel (Star</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="airy-550">
+    <title>Celebrity Interviews</title>
+    <desc>: Tia and Tamera Mowry (2016) : Kim Barker : Justin Baldoni : Sheryl Crow and Dr Jessica Shepherd : Brie Larson</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-550">
+    <title>Sidewalks TV</title>
+    <desc>: Charlie Daniels (2012) : Harry Connick, Jr. : Katrina 'Kat Tat' Jackson (Black Ink Crew: Los Angeles) : Nate Berkus (2021) : Eddie Redmayne (The Theory of Eve</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="airy-550">
+    <title>Sidewalks TV</title>
+    <desc>: Roma Downey (2012) : Carmen Electra : Barbara Niven : Cas Anvar : Joel Meyers and Steve Haggard (Harry Potter and the Cursed Child)</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="airy-550">
+    <title>Sidewalks TV</title>
+    <desc>: Daria Berenato (WWE Sonya Deville) : A. J. Buckley : Kenya Music : Kelly Rowland (2007)</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="airy-550">
+    <title>Celebrity Interviews</title>
+    <desc>: Billy Ray Cyrus : Christina Milian (2017) : Thomas John : Eva Marcille and Christian Keyes (All the Queen's Men) : Gerard Butler and Michelle Monaghan (Machin</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="airy-550">
+    <title>Celebrity Interviews</title>
+    <desc>: Louie Anderson : Gil Birmingham : Peter Mayhew (2007) : Daniel Share-Strom (Thomas &amp; Friends All Engines Go) : Mishel Prada (2021) : Sammy Johnson</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-551">
+    <title>Beachy Beach</title>
+    <desc>Waterfall Townhomeðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Condo For Sale-Horizon Sout Living in Panama City Beach &amp; Beyond!  Living in Panama City B</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-551">
+    <title>Beachy Beach</title>
+    <desc>Beach Safety Panama City Beach Flag Warning System  Hibiscus By The Bay Condo ðï¸Living in Panama City Beach &amp; Beyond!ðï¸ West Endðï¸Living in Panam</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="airy-551">
+    <title>Beachy Beach</title>
+    <desc>Hot 30A Property~Cypress Breeze Plantation~Living in Panama City Beach and Beyond! Callaway Cornersðï¸Living in Panama City Beach &amp; Beyond!ðï¸ West End </desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-551">
+    <title>Beachy Beach</title>
+    <desc>Panama City Beach New Construction lumbus Inlet Beachðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Tips &amp; Tricks in this crazy marketðï¸Living in Pana</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="airy-551">
+    <title>Beachy Beach</title>
+    <desc>Panama City Beach Great Neighborhoodðï¸Hidden Pinesðï¸Living in Panama City Beach &amp; Beyond! Latitude Margaritaville Watersoundðï¸55  Community Panam</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="airy-551">
+    <title>Beachy Beach</title>
+    <desc>Bid-A-Wee Neighborhoodðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Waterfall Townhomeðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Condo For Sale-L</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="airy-551">
+    <title>Slot 04</title>
+    <desc>Brad Stephens &amp; Sunjammers Support GLAM JAM 16 - Beachy Beach Panama City Beach New Construction lumbus Panama City ~ The Coveðï¸Living in Panama City Beach</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="airy-551">
+    <title>Beachy Beach</title>
+    <desc>Laguna Beach Cottageðï¸Living in Panama City Beach &amp; Beyond!ðï¸ West Endðï¸Living in Panama City Beach &amp; Beyond!ðï¸ Lynn Havenðï¸Living in P</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="airy-552">
+    <title>GeorgiaHollywood programming</title>
+    <desc>Roberta Setzu interview - Georgia Hollywood Review TV Angelo Diaz and other Atlanta Film Industry Connections - Georgia Hollywood Review TV Atlanta Jewish Film </desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212060000 +0000" channel="airy-552">
+    <title>GeorgiaHollywood programming</title>
+    <desc>Advertise with the Georgia Hollywood Review Wahlburgers - Georgia Hollywood Review TV LIFE BINDER - Movie of the Week Short Film Kim Leadford &amp; Doris Casap - Ge</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="airy-552">
+    <title>GeorgiaHollywood programming</title>
+    <desc>David Rams - Georgia Hollywood Review TV Alfred âAl Tee" Williams - Georgia Hollywood Review TV JxHines - Georgia Hollywood Review TV Alfred âAl Tee" Willia</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="airy-552">
+    <title>GeorgiaHollywood programming</title>
+    <desc>Oscars 2020 - Red Carpet Series Mark Boomershine - Georgia Hollywood Review TV Denitra Isler Interview - Georgia Hollywood Review TV</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="airy-552">
+    <title>GeorgiaHollywood programming</title>
+    <desc>Red Carpet Movie Premiere Ladon Whitmire's feature film, Purse. Taharka Sankara - Georgia Hollywood Review TV Wahlburgers - Georgia Hollywood Review TV Alahna L</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="airy-552">
+    <title>GeorgiaHollywood programming</title>
+    <desc>Mark Wofford - Georgia Hollywood Review TV Fundraiser Interviews - Georgia Hollywood Review - Red Carpet Series Terri J. Vaughn interview - Georgia Hollywood Re</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="airy-552">
+    <title>GeorgiaHollywood programming</title>
+    <desc>Nasim - Georgia Hollywood Review TV WIFTA Gala - Georgia Hollywood Review - Red Carpet Series Chris LeDoux, Founder/Senior VFX Supervisor of Crafty Apes - Georg</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="airy-552">
+    <title>GeorgiaHollywood programming</title>
+    <desc>Alfred âAl Tee" Williams - Georgia Hollywood Review TV Latina Women In Media Atlanta  - GHR Entertainment News Today Miles Neiman - Georgia Film Fund Initiati</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-633">
+    <title>Jayce and The Wheeled Warriors</title>
+    <desc>Jayce hears a rumour planted by Saw Boss that Audric is aboard the Edro Life ship a ship that is capable of carrying entire civilisations to new galaxies Jayce is able to get aboard the ship by steering the Pride through the thrusters energy flow</desc>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="airy-633">
+    <title>Jayce and The Wheeled Warriors</title>
+    <desc>The Lightning League lands on a desert planet with no plant life assuming that is where Audric would be They are mistakenly led by a mirage of Audric to try and rescue him but they are attacked by the native nomads who have been tricked</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212053000 +0000" channel="airy-633">
+    <title>MASK </title>
+    <desc>Mayhem is obsessed with finding Caesars sword beneath the catacombs of Rome as it is supposed to make him invincible</desc>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212060000 +0000" channel="airy-633">
+    <title>MASK</title>
+    <desc>A millionaire has hired VENOM to steal a machine that can cause ultra sonic vibrations The millionaire wants to become vice president of the Netherlands and if his demands are not met he will destroy all of Hollands dykes He only wanted to bluff -- too bad Mayhem never bluffs</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="airy-633">
+    <title>Teknoman</title>
+    <desc>The Decayed Body</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="airy-633">
+    <title>Teknoman</title>
+    <desc>Labyrinth of Death</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-633">
+    <title>Captain N  The Game Master</title>
+    <desc>Link and Zelda help the N team in building a mechanical dragon the purpose of which is to help them sneak in Dragons Den and put a stop to Dragonlords evil plan of hatching a deadly golden dragon</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-633">
+    <title>Captain N  The Game Master</title>
+    <desc>Pit is heading for disappointment from his TV hero after he decides to aid him versus Mother Brain</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="airy-633">
+    <title>Dungeons  Dragons</title>
+    <desc>Eric carelessly opens a magic box thereby summoning the Ultimate Evil which threatens to destroy everything Even Dungeon Master is no match for it</desc>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="airy-633">
+    <title>Dungeons  Dragons </title>
+    <desc>Venger uses a time portal to change Earths history The team must stop him or they themselves may cease to exist</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="airy-633">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="airy-633">
+    <title>Filler</title>
+    <desc>Filler</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="airy-633">
+    <title>The Herculoids </title>
+    <desc>The Herculoids </desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-633">
+    <title>The Herculoids </title>
+    <desc>The Herculoids </desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212053000 +0000" channel="airy-661">
+    <title>Gullivers Travels</title>
+    <desc>Gullivers Travels</desc>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212053823 +0000" channel="airy-661">
+    <title>Santas Surprise</title>
+    <desc>Santas Surprise</desc>
+  </programme>
+  <programme start="20261212053823 +0000" stop="20261212055215 +0000" channel="airy-661">
+    <title>Elephants Dream</title>
+    <desc>Elephants Dream</desc>
+  </programme>
+  <programme start="20261212055215 +0000" stop="20261212060000 +0000" channel="airy-661">
+    <title>Gift Wrapped</title>
+    <desc>Gift Wrapped</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="airy-661">
+    <title>Alice of Wonderland in Paris</title>
+    <desc>Alice of Wonderland in Paris</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-661">
+    <title>The Adventures of Champion - The Deer Hunters</title>
+    <desc>The Adventures of Champion - The Deer Hunters</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-661">
+    <title>The Adventures of Robin Hood - s02e32 - Highland Fling</title>
+    <desc>The Adventures of Robin Hood - s02e32 - Highland Fling</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="airy-661">
+    <title>The Adventures of Robin Hood - s02e06 - The Imposters</title>
+    <desc>The Adventures of Robin Hood - s02e06 - The Imposters</desc>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="airy-661">
+    <title>The Adventures of Sir Lancelot S1 E21 Knight Errant</title>
+    <desc>The Adventures of Sir Lancelot S1 E21 Knight Errant</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="airy-661">
+    <title>Space Patrol S01E08 The Cloud of Death-</title>
+    <desc>Space Patrol S01E08 The Cloud of Death-</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="airy-661">
+    <title>The Three Stooges  Disorder in the Court</title>
+    <desc>The Three Stooges  Disorder in the Court</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212103000 +0000" channel="airy-661">
+    <title>Beverly Hillbillies 01</title>
+    <desc>Beverly Hillbillies 01</desc>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="airy-661">
+    <title>The Devil in White  Episode 14</title>
+    <desc>The Devil in White  Episode 14</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="airy-661">
     <title>Ghost of Honor</title>
     <desc>Ghost of Honor</desc>
   </programme>
-  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="airy-661">
-    <title>ROBIN_HOOD_Title12</title>
-    <desc>ROBIN_HOOD_Title12</desc>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-661">
+    <title>ROBIN_HOOD_DISC_7Title2</title>
+    <desc>ROBIN_HOOD_DISC_7Title2</desc>
   </programme>
-  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="airy-661">
-    <title>Battle in the Clouds Episode 8</title>
-    <desc>Battle in the Clouds Episode 8</desc>
-  </programme>
-  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="airy-661">
-    <title>The Adventures of Champion - Black Kachina</title>
-    <desc>The Adventures of Champion - Black Kachina</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211131457 +0000" channel="airy-661">
-    <title>DAFFY_DUCK</title>
-    <desc>DAFFY_DUCK</desc>
-  </programme>
-  <programme start="20261211131457 +0000" stop="20261211133000 +0000" channel="airy-661">
-    <title>The Cobweb Hotel</title>
-    <desc>The Cobweb Hotel</desc>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211133617 +0000" channel="airy-661">
-    <title>Dizzy Dishes</title>
-    <desc>Dizzy Dishes</desc>
-  </programme>
-  <programme start="20261211133617 +0000" stop="20261211134622 +0000" channel="airy-661">
-    <title>Susie_the_Little_Blue_Coupe</title>
-    <desc>Susie_the_Little_Blue_Coupe</desc>
-  </programme>
-  <programme start="20261211134622 +0000" stop="20261211140000 +0000" channel="airy-661">
-    <title>The Cobweb Hotel</title>
-    <desc>The Cobweb Hotel</desc>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211140603 +0000" channel="airy-661">
-    <title>Casper the Friendly Ghost   Show   E25 Lonesome Giant</title>
-    <desc>Casper the Friendly Ghost   Show   E25 Lonesome Giant</desc>
-  </programme>
-  <programme start="20261211140603 +0000" stop="20261211141339 +0000" channel="airy-661">
-    <title>Casper the Friendly Ghost    Film   E41 Spooking about Africa</title>
-    <desc>Casper the Friendly Ghost    Film   E41 Spooking about Africa</desc>
-  </programme>
-  <programme start="20261211141339 +0000" stop="20261211142103 +0000" channel="airy-661">
-    <title>Casper the Friendly Ghost    Film   E43 Peekaboo</title>
-    <desc>Casper the Friendly Ghost    Film   E43 Peekaboo</desc>
-  </programme>
-  <programme start="20261211142103 +0000" stop="20261211143000 +0000" channel="airy-661">
-    <title>Casper the Friendly Ghost    Film   E49 Ghost Writer</title>
-    <desc>Casper the Friendly Ghost    Film   E49 Ghost Writer</desc>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="airy-661">
-    <title>CLUTCH CARGO Cliff Dwellers</title>
-    <desc>CLUTCH CARGO Cliff Dwellers</desc>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211150359 +0000" channel="airy-661">
-    <title>Colonel Bleep - Ep 021 - The Earth from outer Space</title>
-    <desc>Colonel Bleep - Ep 021 - The Earth from outer Space</desc>
-  </programme>
-  <programme start="20261211150359 +0000" stop="20261211151104 +0000" channel="airy-661">
-    <title>Colonel Bleep - Ep 019 - Test Of Friendship</title>
-    <desc>Colonel Bleep - Ep 019 - Test Of Friendship</desc>
-  </programme>
-  <programme start="20261211151104 +0000" stop="20261211151841 +0000" channel="airy-661">
-    <title>Colonel Bleep - Ep 028 - The Ingenious Invention</title>
-    <desc>Colonel Bleep - Ep 028 - The Ingenious Invention</desc>
-  </programme>
-  <programme start="20261211151841 +0000" stop="20261211152411 +0000" channel="airy-661">
-    <title>Colonel Bleep - Ep 024 - The Firebomb</title>
-    <desc>Colonel Bleep - Ep 024 - The Firebomb</desc>
-  </programme>
-  <programme start="20261211152411 +0000" stop="20261211153000 +0000" channel="airy-661">
-    <title>Colonel Bleep - Ep 029 - The Invisible Gorilla</title>
-    <desc>Colonel Bleep - Ep 029 - The Invisible Gorilla</desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-661">
-    <title>Wirl E012</title>
-    <desc>Wirl E012</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211160753 +0000" channel="airy-661">
-    <title>The Cobweb Hotel</title>
-    <desc>The Cobweb Hotel</desc>
-  </programme>
-  <programme start="20261211160753 +0000" stop="20261211161959 +0000" channel="airy-661">
-    <title>Susie_the_Little_Blue_Coupe</title>
-    <desc>Susie_the_Little_Blue_Coupe</desc>
-  </programme>
-  <programme start="20261211161959 +0000" stop="20261211163000 +0000" channel="airy-661">
-    <title>Dizzy Dishes</title>
-    <desc>Dizzy Dishes</desc>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211163604 +0000" channel="airy-661">
-    <title>Casper the Friendly Ghost   Show   E20 The Witching Hour</title>
-    <desc>Casper the Friendly Ghost   Show   E20 The Witching Hour</desc>
-  </programme>
-  <programme start="20261211163604 +0000" stop="20261211164339 +0000" channel="airy-661">
-    <title>Casper the Friendly Ghost    Film   E35 Boo Kind to Animals</title>
-    <desc>Casper the Friendly Ghost    Film   E35 Boo Kind to Animals</desc>
-  </programme>
-  <programme start="20261211164339 +0000" stop="20261211165109 +0000" channel="airy-661">
-    <title>Casper the Friendly Ghost    Film   E52 Doing Whats Fright</title>
-    <desc>Casper the Friendly Ghost    Film   E52 Doing Whats Fright</desc>
-  </programme>
-  <programme start="20261211165109 +0000" stop="20261211170000 +0000" channel="airy-661">
-    <title>Casper the Friendly Ghost    Film   E53 Down to Mirth</title>
-    <desc>Casper the Friendly Ghost    Film   E53 Down to Mirth</desc>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="airy-661">
-    <title>Clutch Cargo Swiss Mystery</title>
-    <desc>Clutch Cargo Swiss Mystery</desc>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="airy-661">
-    <title>Better Bait Than Never</title>
-    <desc>Better Bait Than Never</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211180808 +0000" channel="airy-661">
-    <title>Susie_the_Little_Blue_Coupe</title>
-    <desc>Susie_the_Little_Blue_Coupe</desc>
-  </programme>
-  <programme start="20261211180808 +0000" stop="20261211183000 +0000" channel="airy-661">
-    <title>DAFFY_DUCK</title>
-    <desc>DAFFY_DUCK</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-658">
-    <title>Hair Bear Bunch</title>
-    <desc>Hair Bear Bunch</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="airy-658">
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-658">
     <title>Hair Bear Bunch </title>
     <desc>Hair Bear Bunch </desc>
   </programme>
-  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="airy-658">
-    <title>Hair Bear Bunch </title>
-    <desc>Hair Bear Bunch </desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="airy-658">
-    <title>Hair Bear Bunch </title>
-    <desc>Hair Bear Bunch </desc>
-  </programme>
-  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="airy-658">
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>Hair Bear Bunch</desc>
   </programme>
-  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="airy-658">
+  <programme start="20261212050000 +0000" stop="20261212053000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>Hair Bear Bunch</desc>
   </programme>
-  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="airy-658">
+  <programme start="20261212053000 +0000" stop="20261212060000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>Hair Bear Bunch</desc>
   </programme>
-  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="airy-658">
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>The Hair Bears introduce Peevly to an imaginary 10-foot rabbit named Arnie to convince him that he is overworked and needs a vacation</desc>
   </programme>
-  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="airy-658">
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>While auditioning for the parts of the three bears in Goldilocks and the Three Bears Peevly catches up with them</desc>
   </programme>
-  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="airy-658">
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>In a scheme to win 500 the hair Bears match Bananas against the Masked Marvel in a wrestling contest</desc>
   </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-658">
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>Hair Bear Bunch</desc>
   </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="airy-658">
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>The Hair Bears fall short on southern hospitality when they wrongly conclude their new roommate is a spy for Peevly and ship the bear out of the zoo on a tourist bus</desc>
   </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="airy-658">
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>The Hair Bears fall short on southern hospitality when they wrongly conclude their new roommate is a spy for Peevly and ship the bear out of the zoo on a tourist bus</desc>
   </programme>
-  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="airy-658">
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>Hair Bear Bunch</desc>
   </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="airy-658">
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="airy-658">
     <title>Hari 108</title>
     <desc>Hari 108</desc>
   </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="airy-658">
+  <programme start="20261212100000 +0000" stop="20261212103000 +0000" channel="airy-658">
     <title>Hair Bear Bunch</title>
     <desc>Hair Bear Bunch</desc>
   </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-655">
-    <title>FANS0814</title>
-    <desc>FANS0814</desc>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="airy-658">
+    <title>Hair Bear Bunch</title>
+    <desc>Hair Bear Bunch</desc>
   </programme>
-  <programme start="20261211110000 +0000" stop="20261211112927 +0000" channel="airy-655">
-    <title>FANS0820</title>
-    <desc>FANS0820</desc>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="airy-658">
+    <title>Hair Bear Bunch </title>
+    <desc>Hair Bear Bunch </desc>
   </programme>
-  <programme start="20261211112927 +0000" stop="20261211115921 +0000" channel="airy-655">
-    <title>FANS0819</title>
-    <desc>FANS0819</desc>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-658">
+    <title>Hair Bear Bunch </title>
+    <desc>Hair Bear Bunch </desc>
   </programme>
-  <programme start="20261211115921 +0000" stop="20261211122920 +0000" channel="airy-655">
-    <title>Kenney Store Live Bullseye TV Bri Bagwell pt 1</title>
-    <desc>Kenney Store Live Bullseye TV Bri Bagwell pt 1</desc>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-655">
+    <title>“Intentional living start small but believe big!” 1</title>
+    <desc>“Intentional living start small but believe big!” 1</desc>
   </programme>
-  <programme start="20261211122920 +0000" stop="20261211125857 +0000" channel="airy-655">
-    <title>Kenney Store Live Bullseye Max Heather Stalling Part 2</title>
-    <desc>Kenney Store Live Bullseye Max Heather Stalling Part 2</desc>
+  <programme start="20261212043000 +0000" stop="20261212053000 +0000" channel="airy-655">
+    <title>Forgive The Offender CCN</title>
+    <desc>Forgive The Offender CCN</desc>
   </programme>
-  <programme start="20261211125857 +0000" stop="20261211132832 +0000" channel="airy-655">
-    <title>FANS0818</title>
-    <desc>FANS0818</desc>
+  <programme start="20261212053000 +0000" stop="20261212063000 +0000" channel="airy-655">
+    <title>Continued Spiritual Gifts Corey Ross CCN</title>
+    <desc>Continued Spiritual Gifts Corey Ross CCN</desc>
   </programme>
-  <programme start="20261211132832 +0000" stop="20261211135830 +0000" channel="airy-655">
-    <title>FANS0807</title>
-    <desc>FANS0807</desc>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="airy-655">
+    <title>6 21 26 BYB Broadcast The Name of Jesus Casting out Demons Trey Johnson Ministries</title>
+    <desc>6 21 26 BYB Broadcast The Name of Jesus Casting out Demons Trey Johnson Ministries</desc>
   </programme>
-  <programme start="20261211135830 +0000" stop="20261211142830 +0000" channel="airy-655">
-    <title>Kenney Store Live Bullseye Jason Eady Pt 2</title>
-    <desc>Kenney Store Live Bullseye Jason Eady Pt 2</desc>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="airy-655">
+    <title>Kenney Store Live Bullseye TV Jody Bartula and the Barflies Pt 1</title>
+    <desc>Kenney Store Live Bullseye TV Jody Bartula and the Barflies Pt 1</desc>
   </programme>
-  <programme start="20261211142830 +0000" stop="20261211145829 +0000" channel="airy-655">
-    <title>BB605712H</title>
-    <desc>BB605712H</desc>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="airy-655">
+    <title>Kenney Store Live Bullseye Kelton Gutierrez Part 1</title>
+    <desc>Kenney Store Live Bullseye Kelton Gutierrez Part 1</desc>
   </programme>
-  <programme start="20261211145829 +0000" stop="20261211152829 +0000" channel="airy-655">
-    <title>Kenney Store Live Bullseye TV David Cody Reynolds Pt 2</title>
-    <desc>Kenney Store Live Bullseye TV David Cody Reynolds Pt 2</desc>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="airy-655">
+    <title>FANS0813</title>
+    <desc>FANS0813</desc>
   </programme>
-  <programme start="20261211152829 +0000" stop="20261211155828 +0000" channel="airy-655">
-    <title>Kenney Store Live Bullseye Kelton Gutierrez Part 2</title>
-    <desc>Kenney Store Live Bullseye Kelton Gutierrez Part 2</desc>
+  <programme start="20261212083000 +0000" stop="20261212093000 +0000" channel="airy-655">
+    <title>Getting Closer With Our Lord Corey Ross CCN</title>
+    <desc>Getting Closer With Our Lord Corey Ross CCN</desc>
   </programme>
-  <programme start="20261211155828 +0000" stop="20261211165136 +0000" channel="airy-655">
-    <title>Dont Be Scattered Corey Ross</title>
-    <desc>Dont Be Scattered Corey Ross</desc>
+  <programme start="20261212093000 +0000" stop="20261212103000 +0000" channel="airy-655">
+    <title>Behave Like A Christian CCN</title>
+    <desc>Behave Like A Christian CCN</desc>
   </programme>
-  <programme start="20261211165136 +0000" stop="20261211172136 +0000" channel="airy-655">
-    <title>BB605712H</title>
-    <desc>BB605712H</desc>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="airy-655">
+    <title>FANS0810</title>
+    <desc>FANS0810</desc>
   </programme>
-  <programme start="20261211172136 +0000" stop="20261211175135 +0000" channel="airy-655">
-    <title>Kenney Store Live Bullseye TV David Cody Reynolds Pt 1</title>
-    <desc>Kenney Store Live Bullseye TV David Cody Reynolds Pt 1</desc>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="airy-655">
+    <title>Kenney Store Live Bullseye TV Jody Bartula and the Barflies Pt 2</title>
+    <desc>Kenney Store Live Bullseye TV Jody Bartula and the Barflies Pt 2</desc>
   </programme>
-  <programme start="20261211175135 +0000" stop="20261211182135 +0000" channel="airy-655">
-    <title>BYB kingdom</title>
-    <desc>BYB kingdom</desc>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="airy-655">
+    <title>Kenney Store Live Bullseye TV Mason Lively pt 2</title>
+    <desc>Kenney Store Live Bullseye TV Mason Lively pt 2</desc>
   </programme>
-  <programme start="20261211182135 +0000" stop="20261211183000 +0000" channel="airy-655">
-    <title>Destiny Angels Part 2</title>
-    <desc>Destiny Angels Part 2</desc>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="airy-660">
+    <title>PARDON US JUSTICE FOR ALL</title>
+    <desc>PARDON US JUSTICE FOR ALL</desc>
   </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="airy-660">
-    <title>The Lance Wallnau Show - One Ancient Book Reveals Iran Anti-Israel Jew Hatred and What is Facing Us Now</title>
-    <desc>Irans leadership carries the ancient spirit of Haman and the Book of Esther reveals exactly what that means for the end times RIGHT NOW Im breaking down the stunning prophetic parallels between Haman as the Antichrist type his 10 sons mirroring Revelations 10 kings and why the 666 hidden in Hamans very name is no coincidence If you want to understand whats really driving the hatred of Israel and how Gods providence is already positioning His people for the greatest harvest in history you need to watch this NOW</desc>
+  <programme start="20261212043000 +0000" stop="20261212060000 +0000" channel="airy-660">
+    <title>The Impact of the Flexner Report on American Healthcare</title>
+    <desc>Explore the historical influence of the Flexner Report on the US healthcare system with Dr Brian Artis and colleagues Delve into discussions about medical education reform the shift from natural remedies to pharmaceutical dominance and the reports long-lasting effects on medical practices Gain insights into how these changes have affected healthcare outcomes and the ongoing challenges in modern medical practices</desc>
   </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="airy-660">
-    <title>777 Purported Books of the Bible vs The Word of God Did the Vatican Deceive us</title>
-    <desc>Did the Vatican hide the truth about the Bible Are there really 777 books in the Vaticans archives and if so what are they Dr Scott Young revisits this fascinating topic with fresh biblical evidence demonstrating the difference between books of antiquity and the inspired Word of God Discover what Scripture says about itself and why that distinction matters for every believer today</desc>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="airy-660">
+    <title>JMC Broadcasting - Strategies for Retirees Part 8 Action</title>
+    <desc>John Michael Chambers and Brandon Clarke deliver the final call to action in this series finale offering free customized retirement reviews across 40 carriers to help viewers protect assets and secure clear financial income plans before market shifts occur</desc>
   </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="airy-660">
-    <title>Blessed2Teach - Guest Interview Bernadette Smith</title>
-    <desc>Blessed2Teach - Guest Interview Bernadette Smith</desc>
+  <programme start="20261212063000 +0000" stop="20261212080000 +0000" channel="airy-660">
+    <title>Blessed2Teach - Watch the Water Sheila Holm LIVE!</title>
+    <desc>Sheila Holm comes on the B2T Show to give us intel updates and discuss Watch the Water and the restoration of the Freedom Fountain An 8-Year delta on They Never Thought She Would Lose Now They All Lose as  Juan OSavin points to the Q Drop and the WhiteHouse video about restoring the fountains Watch the Water Sheila Holm LIVE</desc>
   </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="airy-660">
-    <title>1795637821956 Ep 2444 Cast Vote Records Data with Edward Solomon Rick Renee Bo Polny Take FiVe FaithNFreedom Slot Fit</title>
-    <desc>1795637821956 Ep 2444 Cast Vote Records Data with Edward Solomon Rick Renee Bo Polny Take FiVe FaithNFreedom Slot Fit</desc>
+  <programme start="20261212080000 +0000" stop="20261212080333 +0000" channel="airy-660">
+    <title>Rick’s Alone Time With God  You to experience the new thing Im doing across this earth</title>
+    <desc>Prophetic word from the Lord on 03092026 Find rest by abiding in Christ and renewing your mind through His Word As you die to self and walk by faith your calling unfolds with supernatural ease</desc>
   </programme>
-  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="airy-660">
-    <title>Kent Henry - Revelation 22 Carriage House Worship</title>
-    <desc>In this live worship session Kent Henry leads from the Carriage House Ministries studios interweaving spontaneous praise scriptural proclamation and earnest prayer drawn from Revelation 22 The stream focuses on the glorious picture of the New Jerusalem the river of the water of life flowing from the throne of God and the triumphant promise of Christs swift return Rooted in his dedicated ministry of uniting biblical prophecy with intercessory worship the time creates an expectant atmosphere for soaking spiritual longing and responding to the Spirit and the Brides call to Come</desc>
+  <programme start="20261212080333 +0000" stop="20261212080655 +0000" channel="airy-660">
+    <title>Rick’s Alone Time With God Deep Divine Intimacy</title>
+    <desc>Prophetic word from the Lord on 02122026 God invites you into 247 intimacy moving beyond isolated alone time to constant real-time communication By remaining yoked and attentive youll distinguish His voice receive instant course corrections and walk in the true abundant life</desc>
   </programme>
-  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="airy-660">
-    <title>The God Prescription - Absolute vs Relative Risk in Medicine</title>
-    <desc>Join us in this informational discussion on medical risks informed consent and seeking the Holy Spirits guidance with Dr Avery Jackson a board-certified neurosurgeon and Caramarie Jackson PA-C You will not want to miss this amazing episode as the Jacksons share a compressive explanation on how risks and percentages can be manipulated and how we need to understand not only the medical terms but Gods Word for your life!</desc>
+  <programme start="20261212080655 +0000" stop="20261212081245 +0000" channel="airy-660">
+    <title>Rick’s Alone Time With God They will want the Jesus they see in you!</title>
+    <desc>Prophetic word from the Lord on 01072026 While the world shakes your peace remains solid through prayer and spiritual discipline By focusing on Christ and putting on His armor you reflect His glory and attract others to His victory</desc>
   </programme>
-  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="airy-660">
-    <title>SkywatchTV - The War Of The Watchers</title>
-    <desc>Who were the Watchers—and why does their story matter today
-Some of the Bibles most mysterious passages point to an ancient supernatural rebellion that changed history In this fascinating episode of SkyWatchTV Joe Horn welcomes bestselling authors Derek Gilbert and Sharon Gilbert to discuss Dereks new book War of the Watchers
-Together they explore the biblical significance of Genesis 6 the Watchers the Nephilim Bashan Mount Hermon Sodom and the supernatural geography that runs throughout Scripture Could these ancient events help explain some of the Bibles most difficult passages—including the origin of demons
-In this episode youll discover
+  <programme start="20261212081245 +0000" stop="20261212082023 +0000" channel="airy-660">
+    <title>Rick’s Alone Time With God Eternal Life_ Your Chance for Abundant Earthly Blessings!</title>
+    <desc>Prophetic word from the Lord on 01172026 The time for half-hearted faith has passed as God judges the wicked and empowers His remnant By submitting fully to Jesus you escape deception and join the righteous movement to reclaim power and enjoy eternal abundant life</desc>
+  </programme>
+  <programme start="20261212082023 +0000" stop="20261212082622 +0000" channel="airy-660">
+    <title>Rick’s Alone Time With God  Gods New Earth Mission_ Hear His Voice Join the Movement!</title>
+    <desc>Prophetic word from the Lord on 03082026 God is doing a new thing on earth and wants to use you to accomplish it By prioritizing intimacy writing down His directions and obeying quickly you will help dismantle ancient strongholds and experience the greatest move of God in history</desc>
+  </programme>
+  <programme start="20261212082622 +0000" stop="20261212083000 +0000" channel="airy-660">
+    <title>Rick’s Alone Time With God Stop The Enemy! Take Your Authority NOW!</title>
+    <desc>Rick’s Alone Time With God Stop The Enemy! Take Your Authority NOW!</desc>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212103000 +0000" channel="airy-660">
+    <title>Back To Nature - Detoxifying for a Healthier You with Dr Jonathan Group</title>
+    <desc>Join Dr Jonathan Group from Global Healing as he discusses the importance of detoxification and clean living Explore topics such as detoxing microplastics chemtrails heavy metals and more Learn about the role of supplements the impact of toxins in our environment and steps to cleanse your body effectively Discover the benefits of using high-quality natural supplements for health and wellness</desc>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212120000 +0000" channel="airy-660">
+    <title>CodeBreakers - Kim Clement’s Saudi Arabia Prophecy New Energy  the Russia Iran Alliance</title>
+    <desc>Could Kim Clement have seen major geopolitical and energy shifts years before they dominated the headlines
 
-• Why Genesis 6 is foundational to understanding the supernatural worldview of the Bible
-• The connection between the Watchers the Nephilim and spiritual warfare
-• Why Bashan Mount Hermon and Sodom play such important roles in biblical history
-• How Jesus confronted the powers of darkness in places associated with the ancient rebellion
-• Other insights from Derek Gilberts brand-new book War of the Watchers
-
-If youve ever wanted to better understand the unseen realm described in Scripture this conversation is one you wont want to miss</desc>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="airy-660">
-    <title>LifeTVNow - The Bible Isnt Losing Power So Whys It Losing Readers</title>
-    <desc>Rev Donna Howell teaches Joe Ardis Horn and Jamie Woodle about slowing down with Scripture Howell models her method of letting a single verse breathe working through Psalm 84 and Job 717-18 and explains the Hebrew word pakad She argues that speed and instant gratification have eroded deep Bible engagement</desc>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211173000 +0000" channel="airy-660">
-    <title>Vote Flipping  Machine Fraud Exposed Red Light Therapy Truth B2T Show Nov 23 2026 FaithNFreedom Slot Fit</title>
-    <desc>Tonight we expose documented vote-flipping in Nevada’s Cast Vote Records and the Smartmatic-to-Dominion machine trail then turn to the science behind red light therapy</desc>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211183000 +0000" channel="airy-660">
-    <title>JMC Broadcasting - Globalists vs Sovereignties The Final War | Eyes on GITMO</title>
-    <desc>Hosted by John Michael Chambers this monthly panel analyzes global financial warfare election integrity concerns and the 25th anniversary of 911 Featuring military experts the discussion calls for national emergency declarations and military tribunals under the Law of War Manual</desc>
+In this powerful episode of CodeBreakers LIVE Donné Clement Petruska revisits some of Kim Clements remarkable prophetic words concerning Saudi Arabia new energy Russia Iran and the changing balance of power in the Middle East</desc>
   </programme>
 </tv>
